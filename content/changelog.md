@@ -3,10 +3,24 @@ title: "Changelog"
 seotitle: "Changelog - what's shipped in Feasible"
 description: "What changed in Feasible, newest first and grouped by month: what you can do now that you couldn't before."
 lede: "What's changed, newest first. Each entry names the release, for anyone self-hosting."
-updated: 2026-11-26
+updated: 2026-11-29
 ---
 
 ## November 2026
+
+### November 29 - a self-hosted install sends mail as you
+
+A self-hosted install that didn't set `FEASIBLE_APP_MAIL_FROM` sent its password resets and reports
+from our address, hello@feasible.lol. Your mail server can't vouch for our domain, so those messages
+failed SPF and DKIM checks and landed in spam or bounced. Now they go out from
+`FEASIBLE_OPERATOR_EMAIL`, the support address a production install already has to set, with
+"Feasible" as the sender's name. If your relay sends as a different address, set
+`FEASIBLE_APP_MAIL_FROM` and it still wins.
+
+If you copied `FEASIBLE_APP_MAIL_FROM=feasible.lol <hello@feasible.lol>` from an older `.env.sample`,
+delete that line. The hosted service sends exactly as before.
+
+[Email settings](/docs/self-hosting/#email) · v0.0.79
 
 ### November 26 - a referrer Feasible knows decides the channel
 
