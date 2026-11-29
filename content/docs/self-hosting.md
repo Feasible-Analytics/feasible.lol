@@ -83,7 +83,7 @@ the development salt, and the process refuses to start and names the variable.
 | `FEASIBLE_ENV=production` | Production mode. It defaults to `development`, which reads `.env` and accepts the development salt. |
 | `FEASIBLE_APP_HOSTED=false` | Turns hosted mode off. It defaults to `true`. [What changes](#turn-off-hosted-mode). |
 | `FEASIBLE_INGEST_SALT` | At least 32 characters, and not the development default. Set it once and don't change it. |
-| `FEASIBLE_OPERATOR_EMAIL` | The support address the people using your install write to. It's the only `FEASIBLE_OPERATOR_*` setting. |
+| `FEASIBLE_OPERATOR_EMAIL` | The support address the people using your install write to, and the address [its mail goes out from](#email). It's the only `FEASIBLE_OPERATOR_*` setting. |
 | `FEASIBLE_APP_BASE_URL` | The public address people type. It goes into the snippet, every email link and the sign-in redirects, so it has to be a full URL. It defaults to `http://localhost:19300`. |
 
 Everything else has a working default. `FEASIBLE_APP_LISTEN` is `127.0.0.1:19301` and
@@ -124,7 +124,8 @@ and:
 - public password signup and Google signup are **disabled**, so exposing the login page to the
   internet doesn't let strangers create accounts. Invited team members can still accept, and existing
   users can sign in and reset passwords;
-- the app's support link points at `FEASIBLE_OPERATOR_EMAIL` instead of us.
+- the app's support link points at `FEASIBLE_OPERATOR_EMAIL` instead of us, and mail goes out from
+  that address instead of ours, unless you set `FEASIBLE_APP_MAIL_FROM`.
 
 ## Creating the first account
 
@@ -493,8 +494,9 @@ and reports never arrive.
 An unknown transport name is an error rather than a silent fallback, and so is `smtp` with no host. A
 box that quietly stopped sending would look healthy while nobody could reset a password.
 
-Set `FEASIBLE_APP_MAIL_FROM` to an address your relay is allowed to send as. A relay rejecting a From
-address it doesn't own is the most common reason a self-hoster's mail silently stops arriving.
+Mail goes out from `FEASIBLE_OPERATOR_EMAIL`. If your relay sends as a different address, set
+`FEASIBLE_APP_MAIL_FROM` to it. A relay rejecting a From address it doesn't own is the most common
+reason a self-hoster's mail silently stops arriving.
 
 ## Google
 
