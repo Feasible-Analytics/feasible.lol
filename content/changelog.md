@@ -3,8 +3,18 @@ title: "Changelog"
 seotitle: "Changelog - what's shipped in Feasible"
 description: "What changed in Feasible, newest first and grouped by month: what you can do now that you couldn't before."
 lede: "What's changed, newest first. Each entry names the release, for anyone self-hosting."
-updated: 2026-11-29
+updated: 2026-12-02
 ---
+
+## December 2026
+
+### December 2 - your MCP address opens a page in a browser
+
+Open your MCP address in a browser and you get a short page that says what it's for, with the
+address to copy and a link to the setup steps. It used to show raw JSON. A self-hosted install shows
+its own address. AI assistants connect exactly as before.
+
+[Set up the MCP server](/docs/mcp/) · v0.0.80
 
 ## November 2026
 

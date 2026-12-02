@@ -344,8 +344,10 @@ recognize rather than an empty answer that reads as "you have no data".
 The endpoint is `POST /mcp`, streamable HTTP, protocol version `2025-06-18`. It takes
 `Authorization: Bearer …` with either an OAuth access token or an API key.
 
-`GET /mcp` is a deliberate 405. This server never opens a stream back to the client, and answering a
-long-poll it won't use would be a socket held open for nothing.
+`GET /mcp` from a client is a deliberate 405. This server never opens a stream back to the client,
+and answering a long-poll it won't use would be a socket held open for nothing. A `GET` that asks for
+`text/html` and not `text/event-stream`, which is what a browser sends, gets a short page about the
+address instead, with `Vary: Accept` and `Cache-Control: no-store`.
 
 Sign-in is OAuth 2.1. Discovery lives at `/.well-known/oauth-authorization-server` and
 `/.well-known/oauth-protected-resource`, client registration is open, and PKCE is required - `S256`
