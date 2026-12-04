@@ -3,10 +3,21 @@ title: "Changelog"
 seotitle: "Changelog - what's shipped in Feasible"
 description: "What changed in Feasible, newest first and grouped by month: what you can do now that you couldn't before."
 lede: "What's changed, newest first. Each entry names the release, for anyone self-hosting."
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 ## December 2026
+
+### December 4 - wrong passwords in settings are limited
+
+Settings now limit wrong password attempts when you confirm a change. Changing your password,
+deleting the account, turning off two-factor and making new recovery codes all ask for your current
+password. Wrong tries there now get the same limit as the sign-in form, 10 in 15 minutes, shared
+across those four forms. There's nothing for you to do.
+
+Thanks to @arhuman (KwalitAI) for the report.
+
+[The change on GitHub](https://github.com/Feasible-Analytics/app.feasible.lol/pull/373) · v0.0.81
 
 ### December 2 - your MCP address opens a page in a browser
 
