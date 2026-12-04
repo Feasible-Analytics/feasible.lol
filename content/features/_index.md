@@ -5,7 +5,7 @@ description: "Everything Feasible does: the one-page dashboard, goals, funnels, 
 lede: "Every feature is in the one plan. No add-ons. No higher tier."
 ---
 
-Pick a feature below. Each page tells you what it does and what it doesn't do.
+Pick a feature below. Each page tells you what it does and how it works.
 
 You get unlimited sites and teammates, plus one million pageviews and custom
 events a month for $9.99. Hosted or [self-hosted](/open-source/), it's the same

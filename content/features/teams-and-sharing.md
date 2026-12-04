@@ -5,11 +5,6 @@ lede: "Invite everyone. There's no per-seat price, so nobody has to share a logi
 weight: 60
 shot: "app/sharing.png"
 shotAlt: "The Visibility settings screen, showing the public dashboard marked private with a button to publish it, and one shared link named Marketing team listed with its URL, password and embeddable columns and a Revoke button."
-note: |
-  There's no SSO and no SAML. It isn't built, and the team settings page says so
-  on screen rather than in a footnote. When it lands it'll be in the one plan
-  like everything else, but today, if your company requires SAML to approve a
-  tool, Feasible won't pass that review.
 ---
 
 Every plan has unlimited teammates. Five roles cover the team. Two more cover

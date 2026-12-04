@@ -6,9 +6,7 @@ weight: 120
 checked: 2026-09-08
 note: |
   Above roughly ten million estimated row reads, a query can come back as a
-  labeled sample with a button to demand the exact number. And a filtered report
-  that has to touch raw rows still scans every session in the range - a heavily
-  filtered all-time query is the slow case, and we know it.
+  labeled sample with a button to demand the exact number.
 ---
 
 **3,650 bytes gzipped.** That's the whole tracking script - 7,645 bytes before

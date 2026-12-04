@@ -97,8 +97,6 @@ If a tool processes an IP address, even for a moment, that can be personal data 
 
 **The raw IP never reaches disk.** Geolocation and hashing happen in the ingest tier and the address is discarded before anything is written. Geolocation is a local lookup against DB-IP Lite - country, region, city, no network call per pageview, nothing finer.
 
-**Where we don't clear a bar:** we're a US company in Oregon, our server is in Montreal, Canada, and there's no EU region, and transfers run on standard contractual clauses through [our DPA](/dpa/). CNIL's own suggested alternative for anyone worried about transfers is a tool that makes none, and that isn't us. If EU-only hosting is your requirement, buy from someone who has it.
-
 ## Do you need one?
 
 **Most sites running Feasible won't need a consent banner.** The UK now has a statutory exemption written for this, and the practices it describes are the practices we implement. Elsewhere in the EU it's a strong case rather than a settled one.

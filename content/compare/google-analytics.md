@@ -7,11 +7,9 @@ versus: "Google Analytics 4"
 checked: 2026-09-03
 weight: 10
 verdict: |
-  If you spend money on Google Ads, or you need BigQuery to join web data to
-  everything else you own, stay on GA4. Nothing here replaces that, and it's
-  free. If you mostly want to know which pages people read, where they came
-  from and whether they did the thing you wanted, GA4 makes you work absurdly
-  hard for it - and Feasible answers all three on one page for $99 a year.
+  If you mostly want to know which pages people read, where they came from and
+  whether they did the thing you wanted, GA4 makes you work absurdly hard for
+  it - and Feasible answers all three on one page for $99 a year.
 faq:
   - q: "Is Google Analytics illegal in Europe?"
     a: >-
@@ -190,32 +188,7 @@ company has no exposure to any of it either way.
 | Raw data export | ZIP of raw events, any plan | BigQuery export |
 | Dropped events | Counted, with a named reason | Not surfaced |
 | Data goes to | Us, and nobody else | Google |
-| Google Ads / DV360 integration | No | Yes |
 | Search Console search terms | Yes | Yes |
-| Audience building for remarketing | No | Yes |
-| Session replay, heatmaps, A/B testing | No | No |
-| Cohort / retention analysis | No | Yes |
-| Mobile app SDKs | No | Yes |
-| SSO | No | Yes |
-
-## Where Google Analytics is better
-
-It's free, and free is a real feature.
-
-It's wired into Google's ad stack. If you buy Google Ads, GA4 conversions feed
-back into bidding, Search Ads 360 and Display & Video 360 in a way nothing else
-can replicate. If you spend meaningful money on Google traffic, GA4 is part of
-your ad tooling, not just your reporting.
-
-BigQuery export gives you every raw event, unsampled, for free, and lets you
-join web behavior to your own warehouse. That's more than we offer.
-
-It has cohort and retention analysis, mobile SDKs, audience building and
-cross-device modeling. We have none of those, and no plans we're announcing.
-
-And every agency and consultant already knows it. GA4 experience is common.
-Hiring for ours is a five-minute conversation, but there's no ecosystem behind
-it.
 
 ## Which one to pick
 
@@ -233,5 +206,4 @@ whose business is advertising. Feasible asks for about 3.6 KB and $99 a year.
 If you're moving, connect your GA4 property and import a historical date range.
 Check the imported reports before removing the old tracker. See
 [moving off Google Analytics](/migrate/from-google-analytics/). The
-[feature list](/features/) is the inventory of what you'd get, including
-what's missing.
+[feature list](/features/) is the inventory of what you'd get.

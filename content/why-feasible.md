@@ -65,10 +65,4 @@ the hosted and [self-hosted](/open-source-web-analytics/) product.
 **A limit that doesn't shut you off.** Go over one million and we email you. We
 don't throttle, sample, delete, or add an overage charge.
 
-## The catch
-
-We're small and new. We don't offer an account manager or a signed uptime
-agreement. We do offer the source code, a complete export, and a price you can
-understand.
-
 Counting pageviews was always cheap. We priced it like it.

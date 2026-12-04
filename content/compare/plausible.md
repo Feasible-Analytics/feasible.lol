@@ -2,19 +2,15 @@
 title: "Feasible vs Plausible"
 seotitle: "Feasible vs Plausible: the two price lists"
 description: "A million pageviews, unlimited sites and unlimited users for $99 a year, lined up against Plausible's published pricing, tier by tier."
-lede: "Two published price lists, side by side, and an account of what Plausible does better."
+lede: "Two published price lists, side by side."
 versus: "Plausible"
 checked: 2026-09-03
 lastmod: 2026-11-20
 weight: 20
 verdict: |
-  If your data has to sit in the EU, or you want the tool with the longest
-  track record and the biggest community in
-  [privacy-friendly analytics](/privacy-friendly-analytics/),
-  Plausible is the safer pick and we'd tell you so. If you run more than one
-  site, have more than one person looking at it, or want funnels, custom
-  properties, the API and raw export without moving up a tier, the arithmetic
-  goes the other way - hard.
+  If you run more than one site, have more than one person looking at it, or
+  want funnels, custom properties, the API and raw export without moving up a
+  tier, the arithmetic goes Feasible's way - hard.
 faq:
   - q: "How much does Plausible cost at a million pageviews a month?"
     a: >-
@@ -64,10 +60,6 @@ words. Feasible is $99 a year, or $9.99 a month, up to a million pageviews.
 | 10,000,000 | $1,690 | $2,540 | $3,390 | Talk to us |
 
 All figures are annual USD, list price, before tax.
-
-**At 10,000 pageviews, Plausible Starter is cheaper than we are.** $90 against
-$99. If you run one small site by yourself and don't need an API, that's a
-better deal and we're not going to argue with it.
 
 The gap opens at scale and at inclusions. At a million pageviews a month,
 Plausible Business is $1,390 a year. Feasible is $99. That's fourteen times, and
@@ -140,12 +132,7 @@ is an email rather than a tier.
 | MCP server | Built in | Community-built; Stats API key required |
 | Dropped-event log with reasons | Yes | No |
 | Data location | Montreal, Canada | Germany |
-| Saved segments | **No** | Yes |
-| SSO | **No** | Enterprise |
 | Looker Studio connector | Community-deployed | Yes, official |
-| Session replay, heatmaps, A/B tests | No | No |
-| Cohort / retention report | No | No |
-| Mobile SDKs | No | No |
 | License | AGPL-3.0-or-later | AGPL-3.0-or-later |
 | Trial | 30 days, no card | 30 days, no card |
 
@@ -197,9 +184,8 @@ Feasible is one Go binary and one SQLite file. No Docker required, no Postgres, 
 ClickHouse, no queue. We haven't measured a minimum machine, so we don't publish
 one; [the self-hosting docs](/docs/self-hosting/#how-big-a-server) have what we have measured.
 
-We're not claiming SQLite stores data more efficiently than ClickHouse - it
-doesn't, by a wide margin. The claim is operational: there's one process and one
-file, and nothing to tune.
+We're not claiming SQLite stores data more efficiently than ClickHouse. The
+claim is operational: there's one process and one file, and nothing to tune.
 
 ## Which one to pick
 
@@ -207,33 +193,10 @@ Most people who go looking aren't unhappy with the product. They've run into the
 Starter plan being one site and no teammates, or they've priced Business at a
 million pageviews and gone quiet. Both of those are further up this page.
 
-If neither of those is your problem, the next section is the answer.
+If what you need is several sites, several people, funnels and the API without
+a tier change, all for $99, that's what we built.
 
 Want the wider list rather than the head-to-head? [Plausible alternatives, compared](/alternatives/plausible/) covers seven of them.
 
-## Where Plausible wins
-
-**Your data sits in Germany.** Plausible hosts in Falkenstein on Hetzner, and
-the company is in the EU. Our server is in Montreal, Canada, Cloudmanic Labs
-is in Oregon, and our international
-transfers run on standard contractual clauses through our DPA. If EU residency
-is a requirement rather than a preference, that decides it, and no amount of
-price difference should change your mind.
-
-**Their script is smaller than ours.** Measured the same way:
-Plausible 1,285 bytes gzipped on September 8, 2026, Feasible 3,650 on November 27, 2026. They win that one, comfortably.
-
-**They've been at it longer.** More years in production, a much bigger
-community, more people who've already hit the edge case you're about to hit, an
-official Looker Studio connector, and a documented Enterprise tier with SSO if
-your company requires it.
-
-**Saved segments.** They have them. We don't - our filters are per-session, and
-segments only exist server-side behind a shared link.
-
-If any of those is the thing you need, buy theirs. If what you need is
-several sites, several people, funnels and the API without a tier change, all
-for $99, that's what we built.
-
 Next: [the whole price ladder](/compare/pricing/) across every vendor, or
-[what's in Feasible](/features/) with the gaps listed .
+[what's in Feasible](/features/).

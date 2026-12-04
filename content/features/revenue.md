@@ -7,8 +7,7 @@ note: |
   The revenue metrics don't appear in the dashboard's six tiles or the drawer's
   columns. Money shows up as a sub-line on goal rows, and the totals - total
   revenue, average revenue, revenue per visitor - come back through the query
-  API. There are also no dedicated ecommerce events: no cart, no products, no
-  line items. Just an amount and a currency.
+  API.
 ---
 
 Any [goal](/features/goals-and-funnels/) can carry money. Mark it as a revenue

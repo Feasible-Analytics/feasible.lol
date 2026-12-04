@@ -16,7 +16,7 @@ faq:
   - q: "Do you offer a DPA?"
     a: "Yes. It's part of the terms and needs no signature. It includes sub-processors, a 72-hour breach notice, standard contractual clauses, and the UK Addendum."
   - q: "Where is the data stored?"
-    a: "The hosted service runs on a server in Montreal, Canada, and the company is in Oregon. There's no EU region. Use self-hosting or another vendor if EU-only storage is required."
+    a: "The hosted service runs on a server in Montreal, Canada, and the company is in Oregon. For EU-only storage, self-host Feasible in the EU."
   - q: "Is Google Analytics GDPR compliant?"
     a: "There's no current EU-wide ban on Google Analytics. The practical drawbacks are consent banners, retention limits, thresholded reports, and possible sampling."
   - q: "What about CCPA and PECR?"
@@ -124,8 +124,8 @@ The practical drawbacks are simpler:
   standard property, and Google notes that a property which becomes "Large" is
   automatically reduced to 2 months, with older event-level data permanently
   deleted ([Google's own
-  page](https://support.google.com/analytics/answer/7667196)). Feasible keeps 5
-  years on the $99 plan.
+  page](https://support.google.com/analytics/answer/7667196)). Feasible keeps
+  your data with no time limit while your account is open.
 - **Reports get thresholded.** Rows disappear when counts are low and
   demographics are in play. Google, verbatim: "Data thresholds are system defined.
   You can't adjust them."
@@ -143,11 +143,9 @@ The practical drawbacks are simpler:
 ## What we store, where, and under what contract
 
 **Where.** The hosted service runs on a server in Montreal, Canada. Cloudmanic
-Labs is in Oregon. There's no EU region.
-The DPA uses standard contractual clauses and the UK Addendum.
+Labs is in Oregon. The DPA uses standard contractual clauses and the UK Addendum.
 
-For EU-only storage, [self-host Feasible](/open-source-web-analytics/) in the EU
-or pick an EU-hosted vendor.
+For EU-only storage, [self-host Feasible](/open-source-web-analytics/) in the EU.
 
 **The contract.** The [DPA](/dpa/) needs no signature. It covers the data,
 security measures, sub-processors, breach notice, standard clauses, and UK

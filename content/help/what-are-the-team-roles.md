@@ -30,5 +30,3 @@ Some notes on the edges, because that's where role systems break:
 **An unrecognized role fails closed.** No access, rather than some.
 
 Change someone's role under **Settings → Members**. To [invite somebody new](/help/how-do-i-invite-someone-to-my-team/), it's the same screen.
-
-There's no SSO or SAML today. The team settings page says so on screen rather than letting you hunt for it. When it lands it'll be in every plan, like everything else here, rather than sold as an enterprise tier.

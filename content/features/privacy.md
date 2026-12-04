@@ -6,9 +6,7 @@ weight: 20
 note: |
   The visitor identifier is pseudonymous, not anonymous, and our own privacy doc
   says so - somebody holding the shared salt and the stored hashes could
-  brute-force candidates. We're also in Oregon, with our server in Montreal, Canada. There's no EU region
-  to pick, and international transfers run on standard contractual clauses
-  through the DPA.
+  brute-force candidates.
 ---
 
 Feasible sets no cookies on the sites it measures.
@@ -65,9 +63,8 @@ stored hashes. Somebody holding only the database can't.
 
 So a returning visitor is a new person tomorrow. That's the trade: nothing in
 Feasible joins one day's identifiers to the next, so there's no profile across
-days. It's also why Feasible has no user-level report, no cross-site
-identity and no cohort analysis. Those need a durable identifier, and there
-isn't one.
+days. It's also why Feasible has no user-level report and no cross-site
+identity. Those need a durable identifier, and there isn't one.
 
 Because the derivation uses the registrable domain, `app.example.com` and
 `example.com` share visitors on purpose.
