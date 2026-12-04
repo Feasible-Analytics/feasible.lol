@@ -27,10 +27,6 @@ The software is cheap to run, so [the price is cheap too](/why-feasible/).
 When you contact support, you talk to the team that builds Feasible. There's no
 phone tree, account manager, or sales quota.
 
-There's also no 24-hour phone line, SOC 2 report, ISO 27001 certificate, or
-third-party penetration test. If your company requires one, Feasible isn't a
-fit. [See what we do have](/security/).
-
 Support runs on Pacific time. Most email gets an answer in a day or two. [Here's
 how support works](/support/).
 

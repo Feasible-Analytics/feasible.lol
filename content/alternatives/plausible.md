@@ -2,7 +2,7 @@
 title: "Plausible alternatives, compared"
 seotitle: "Plausible alternatives: seven tools, real prices"
 description: "Seven Plausible alternatives on price, limits and licence, with each vendor's own published figure and the date we checked it. We make one of them."
-lede: "Seven tools that do what Plausible does. What they cost, and where each one beats us."
+lede: "Seven tools that do what Plausible does, and what each one costs."
 kicker: "ROUNDUP"
 weight: 20
 wide: true
@@ -58,7 +58,7 @@ All three Plausible tiers are listed because leaving the middle one out would fl
 
 Prices read from the vendor's own pricing page on November 20, 2026. Prices change; the links are there so you can check.
 
-## Each one, and where it beats us
+## Each one
 
 ### Umami
 
@@ -66,15 +66,11 @@ The closest thing to a like-for-like swap, and **MIT licensed, which is genuinel
 
 Cloud Pro is flat to a million events at $240 a year, which is the second-cheapest number in the table.
 
-**Where it beats us:** the licence, and a large self-hosting community.
-
 **The cost:** monthly billing only, so there is no annual discount. Retention is two years. The unit is events including each stored property, so a pageview carrying five properties can bill as six.
 
 ### Pirsch
 
 $540 a year at a million, unlimited seats, fifty sites, and **unlimited retention**. Fathom also advertises unlimited history, Plausible now has no retention limit while subscribed, and we don't set one either.
-
-**Where it beats us:** it's an EU vendor. Pirsch is a German company, and we're in Oregon.
 
 **The cost:** no funnels and no teams on Standard. The unit adds 10% of session-extension events on top of pageviews and custom events.
 
@@ -82,15 +78,11 @@ $540 a year at a million, unlimited seats, fifty sites, and **unlimited retentio
 
 Running since 2018 and unusually good at the unglamorous parts. EU isolation is free on every plan: EU visitors' pageviews route to EU servers where the IP is stripped before anything reaches US infrastructure. Retention is "forever". 75 sites at the million-pageview tier.
 
-**Where it beats us:** EU isolation on a US-run product, and a seven-year track record we do not have.
-
 **The cost:** $600 a year at a million, closed source, and neither funnels nor custom properties at any price.
 
 ### Simple Analytics
 
 Clean, opinionated, and long-established. Good exports and a genuinely simple dashboard.
-
-**Where it beats us:** design taste and a longer history.
 
 **The cost:** extra seats are $200 a year each beyond the first, and the self-serve plan stops at 2.5 million a month.
 
@@ -98,15 +90,11 @@ Clean, opinionated, and long-established. Good exports and a genuinely simple da
 
 The deepest tool in the category and the oldest, shipping since 2007. Segments, custom dimensions, heatmaps, A/B testing, roll-up reporting, ecommerce, and a real on-premise install where the core is free under GPL-3.0.
 
-**Where it beats us:** feature depth, and the fact that a public-sector procurement office has heard of it. If you need on-premise with an audit trail and a support contract, this is the answer and we are not close.
-
 **The cost:** $2,040 a year at a million **hits** on Cloud. A hit is a pageview, event, download, outbound click or site search, so a site with download tracking often needs a tier above its pageview count. Premium plugins are sold separately.
 
 ### GoatCounter
 
 Free for reasonable public use, tiny, and run by one person who has been doing it for years. EUPL-1.2.
-
-**Where it beats us:** it is free, and for a personal blog that is the whole argument.
 
 **The cost:** it does not scale to a million pageviews on the hosted tier, and there are no funnels, properties or teams.
 
@@ -116,26 +104,16 @@ $99 a year, flat, to a million pageviews and custom events. Unlimited sites, unl
 
 **Where we beat the list:** nothing is metered except pageviews and events, and nothing is held back from the open-source build. No cut-down community edition, no feature behind a higher tier.
 
-**The cost:** we are new. Launched in 2026, hosted in Montreal, Canada, with none of the track record Plausible, Fathom or Matomo have earned. Our tracker is 3,650 bytes gzipped, about 2.8 times bigger on the wire than Plausible's. And if you want data in the EU, we do not have an answer yet.
-
 ## Tools that show up in these lists but are not alternatives
 
-Roundups for this query often include [PostHog](https://posthog.com/) and similar product-analytics platforms. They are good tools solving a different problem: session replay, feature flags, experiments and funnels over user identity. If that is what you want, none of the tools in the table above will satisfy you, including ours.
+Roundups for this query often include [PostHog](https://posthog.com/) and similar product-analytics platforms. They are good tools solving a different problem: session replay, feature flags, experiments and funnels over user identity. If that is what you want, none of the tools in the table above will satisfy you.
 
 ## Which to pick
 
 - **You want the licence to be permissive.** Umami. MIT beats every AGPL and GPL option here.
-- **You need data in the EU.** Stay on Plausible, or look at Fathom's EU isolation. We cannot help and neither can most of this table.
+- **You need data in the EU.** Stay on Plausible, or look at Fathom's EU isolation.
 - **You need depth and on-premise procurement.** Matomo.
 - **You run a personal site.** GoatCounter, free.
 - **You left because of the ladder.** That is us. One price, nothing metered but pageviews and events, and everything included at the bottom tier.
-
-## Where Plausible wins
-
-Maturity and hosting, and neither is close.
-
-Plausible has run in production for years with a large customer base, hosts in Falkenstein, Germany, with the company in Estonia, and has a straightforward answer for a European buyer who wants their data in Europe. Their tracker is 1,285 bytes gzipped, smaller than ours. Community Edition is AGPL-3.0-or-later with unlimited sites and seats and includes the Stats API.
-
-If those things matter more to you than the price ladder, the honest advice is to stay where you are.
 
 If you want the head-to-head instead of the roundup, [Feasible vs Plausible](/compare/plausible/) puts the two price lists side by side.

@@ -1,25 +1,21 @@
 ---
 title: "Feasible vs Umami"
 seotitle: "Feasible vs Umami - price, event counting, license"
-description: "Umami has a more permissive license and a free tier. Feasible counts fewer things toward your limit."
-lede: "Umami's license is more permissive than ours and its free tier is real. Its meter counts every stored event property. Both of those are worth knowing."
+description: "Umami counts every stored event property toward your limit. Feasible counts pageviews and custom events, for $99 a year against $240."
+lede: "Umami's meter counts every stored event property. That's worth knowing before you compare prices."
 versus: "Umami"
 checked: 2026-09-03
 lastmod: 2026-11-20
 weight: 60
 verdict: |
-  If you're self-hosting and the license matters to you, take Umami - MIT is
-  more permissive than our AGPL and that isn't a close call. If you want a free
-  tier for a hobby site, take Umami. If you're paying, want annual billing, more
-  than two years of history, more than ten seats, or a limit that doesn't grow
-  every time you attach a property to an event, we're the better deal at $99
-  against $240.
+  If you're paying, want annual billing, more than two years of history, more
+  than ten seats, or a limit that doesn't grow every time you attach a property
+  to an event, we're the better deal at $99 against $240.
 faq:
   - q: "Is Umami's license more permissive than Feasible's?"
     a: >-
       Yes. Umami is MIT-licensed and has been since 2020. Feasible is
-      AGPL-3.0-or-later, which adds a network clause MIT doesn't have. If
-      license permissiveness is your deciding factor, Umami wins it outright.
+      AGPL-3.0-or-later, which adds a network clause MIT doesn't have.
   - q: "How does Umami count events?"
     a: >-
       Their FAQ says usage counts pageviews plus custom events plus custom event
@@ -40,21 +36,6 @@ faq:
       in it.
 ---
 
-Start with the two things Umami does better, because they're not small.
-
-**Umami is MIT-licensed.** The whole repository, since 2020. Feasible is
-AGPL-3.0-or-later. MIT is more permissive than AGPL - you can modify Umami, run
-it as a service for other people and keep your changes to yourself, and our
-license says you can't. If license permissiveness is what you're optimizing for,
-this comparison is already over and Umami won it.
-
-**Umami has a free tier.** Hobby is $0, one website, 100,000 events a month, six
-months of retention. We have no free plan - a 30-day trial with no card, and
-then $9.99. For a personal blog, free beats $99 and we're not going to pretend
-otherwise.
-
-Now the rest.
-
 ## The price
 
 From [Umami's pricing page](https://umami.is/pricing), read November 20, 2026.
@@ -70,7 +51,7 @@ and you can cancel at any time." So Pro is $240 a year against our $99, and
 Business is $2,400.
 
 Umami is the closest thing to us on price in this whole comparison - 2.4 times,
-not 14 or 20. That's worth saying plainly instead of burying it.
+not 14 or 20.
 
 ## What counts as an event
 
@@ -112,16 +93,12 @@ doesn't.
 | | Feasible | Umami Cloud |
 |---|---|---|
 | Paid price | $9.99/mo · **$99/yr** | $20/mo · **$240/yr** (no annual discount) |
-| Free tier | No | Yes - 1 site, 100K events, 6 months |
 | Billing unit | Pageviews + custom events | Events - pageviews + custom events + **each stored property** |
 | Sites | Unlimited | 20 on Pro |
 | Team members | Unlimited, 5 roles + guests | 10 on Pro |
 | Retention | Unlimited | 2 years on Pro, 5 on Business |
 | API access | Every plan | Pro and up |
 | Data import | Every plan | Pro and up |
-| Session replay | **No** | Business - 5,000 included, then $0.005 each |
-| Heatmaps | **No** | Business and up |
-| SSO / SAML | **No** | Enterprise |
 | Webhooks | Yes | Not published |
 | MCP server | Built in | Not published |
 | Dropped-event log with reasons | Yes | No |
@@ -173,19 +150,6 @@ We think that's the most useful thing in the product, and it's the one place
 where "we never fail silently" is a feature you can point at rather than a
 slogan.
 
-## The script
-
-Measured with `gzip -9`: Umami 2,301 bytes on September 8, 2026, Feasible
-3,650 on November 27, 2026.
-Theirs is smaller. Both are small enough that it isn't the reason to choose
-either one - the number that matters in this category is Google's 148,590.
-
-## Where Umami wins
-
-The MIT license, plainly. A free tier we don't have. Session replay and heatmaps
-on their Business plan, neither of which we offer at any price. A smaller
-script. A much bigger GitHub community and more years in the wild.
-
 ## Where Feasible wins
 
 You want annual billing and $99 instead of $240. You want more than two years of
@@ -195,4 +159,4 @@ want the self-hosted build to be identical to the hosted one, with nothing held
 back.
 
 More: [the whole price ladder](/compare/pricing/), or
-[what's in Feasible](/features/) including what isn't.
+[what's in Feasible](/features/).

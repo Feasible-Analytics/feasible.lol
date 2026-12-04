@@ -4,8 +4,8 @@ description: "Six filter operators that live in the URL, shields that stop count
 lede: "Narrow the report you're reading, stop counting what you never wanted, and merge the URLs that are really one page."
 weight: 90
 note: |
-  There are no saved segments. A filter set lives in the URL and nowhere else - no naming it, no picking it from a list. And a shield only applies to events
-  that arrive after it's live; it never removes traffic you already counted.
+  A shield only applies to events that arrive after it's live. It never removes
+  traffic you already counted.
 ---
 
 Three different tools that get confused with each other. Filters change the

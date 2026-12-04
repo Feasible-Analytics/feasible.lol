@@ -9,9 +9,8 @@ lastmod: 2026-11-23
 weight: 5
 wide: true
 verdict: |
-  Below about 100,000 pageviews a month, several of these are cheaper than we
-  are and you should take one. Above that, the spread is $99 to $2,040 for
-  counting the same traffic. The number that decides your real bill isn't on
+  At a million pageviews a month, the spread is $99 to $2,040 for counting the
+  same traffic. The number that decides your real bill isn't on
   any pricing page - it's what the vendor counts as one unit, so check that
   first.
 faq:
@@ -78,12 +77,7 @@ it, before tax.
 
 A dash means the vendor doesn't offer that volume on that plan. Simple Analytics' self-serve plan stops at 2.5 million a month ($1,200 a year); above that it's a quoted Enterprise plan, and their smallest paid tier is 100,000, so a 10,000-pageview site pays $200 or takes their free plan. Umami Pro has no ceiling: past its million, each event is $0.00003, so its 5M and 10M figures are overage, and at 10M their Business plan is the cheaper one.
 
-**We're not the cheapest at the bottom.** At 10,000 pageviews a month, Pirsch
-Standard is $60 and Plausible Starter is $90, both under our $99, and Google
-Analytics and Umami Hobby are free. If you run one small site by yourself, one
-of those is a better deal and you should take it.
-
-At a million pageviews a month, the same list runs $99 to $2,040. That's the
+At a million pageviews a month, the list runs $99 to $2,040. That's the
 part we built a company around.
 
 To run your own sites, traffic and team against this table, use the
@@ -221,8 +215,8 @@ from what Plausible's README asks for. And Matomo's developer docs say that
 above 500 page views a day you should turn off browser archiving and run
 archiving from cron - which then becomes something you check weekly.
 
-We're not claiming SQLite stores data more efficiently than a column store. It
-doesn't. The claim is operational: one process, one file, nothing to tune.
+We're not claiming SQLite stores data more efficiently than a column store. The
+claim is operational: one process, one file, nothing to tune.
 
 ## How to work out your own number
 

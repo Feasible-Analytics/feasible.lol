@@ -59,17 +59,9 @@ Plainly, because you'll find out anyway. Every argument for [simple web analytic
 
 **You can't build an arbitrary custom report.** There's no report builder, no drag-and-drop dimension canvas, no saving a view and naming it. If your job is to answer a question nobody has asked before, in a shape nobody has used before, this is the wrong screen.
 
-**There's no saved segment list, no session replay, no heatmaps, no cohort or retention report, and no A/B testing.** Referrer is a filter, not its own report card.
-
-Search terms aren't on that list. Connect Search Console and the last card shows what people typed into Google to find you.
-
-Some of those are missing because we haven't built them. Some are missing because we don't think they belong in a tool this size, and session replay is the clearest case: a recording of one person's session is a different product with a different privacy story, and the UK's own analytics exemption draws the line in that place.
-
 The escape hatch is that we didn't lock the door. The [Stats API](/features/) is in every plan and every build - there's no plan check in that code at all - and raw event export is a button that produces a ZIP with the roll-up CSVs and the raw rows. So when you do need the arbitrary report, you take your data and build it somewhere designed for arbitrary reports. That's a better answer than us growing a worse version of that product inside this one.
 
-## Who shouldn't use this
-
-If you're an analyst who lives in explorations, you'll be bored in an hour. If you need session recordings or heatmaps to do your job, we don't have them and won't pretend otherwise. If you have a genuine attribution modeling problem across paid channels, that's a different category of tool and you should buy it.
+## Who it's for
 
 If you run a site, and once a week you want to know which pages people read, where they came from, and whether the thing you changed worked - that's the whole design brief, and it fits on one screen.
 

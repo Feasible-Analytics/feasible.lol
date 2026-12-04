@@ -2,7 +2,7 @@
 title: "Google Analytics alternatives, compared"
 seotitle: "Google Analytics alternatives: what you give up"
 description: "Nine Google Analytics alternatives compared on price, limits and privacy - Plausible, Fathom, Matomo, Umami, GoatCounter and more. We make one of them."
-lede: "Nine Google Analytics alternatives. What they cost, where they win, and what you give up."
+lede: "Nine Google Analytics alternatives, and what each one costs."
 kicker: "ROUNDUP"
 weight: 10
 wide: true
@@ -100,17 +100,13 @@ event tracking, a download, an outlink, an onsite search or a content tracking
 request" - their FAQ. Sites with download and outbound-link tracking often need a
 tier one or two steps above their pageview count.
 
-## Each one, and where it beats us
+## Each one
 
 ### Matomo
 
 The deepest tool in the list and the oldest - shipping since 2007. Segments,
 custom dimensions, heatmaps, A/B testing, roll-up reporting, ecommerce, a very large documentation library, and a real on-premise install where the core is free under GPL-3.0. Cloud
 hosts in Europe.
-
-**Where it beats us:** feature depth, and the fact that a public-sector
-procurement office has heard of it. If you need on-premise with an audit trail
-and a support contract, this is the answer and we're not close.
 
 **The cost:** $2,040 a year at a million hits on Cloud, a 46,323-byte gzipped
 tracker, premium plugins under a proprietary EULA, and a sizing table that goes
@@ -120,12 +116,8 @@ from 2 GB of RAM at 100,000 hits to 8 GB at a million.
 
 The product that made this category mainstream, and the most polished thing in
 it. Hosted in Falkenstein, Germany, with the company in Estonia. Their tracker
-measured 1,285 bytes gzipped - smaller than ours. Community Edition is
+measured 1,285 bytes gzipped. Community Edition is
 AGPL-3.0-or-later with unlimited sites and seats, and it includes the Stats API.
-
-**Where it beats us:** maturity and EU hosting, plainly. Years of production, a
-big customer base, and a straightforward answer for a European buyer who wants
-data in Europe. We're a US company hosting in Canada, with no EU region, and can't match that.
 
 If Plausible is what you're actually weighing, [seven alternatives to it,
 compared](/alternatives/plausible/) goes deeper than this entry does.
@@ -143,10 +135,6 @@ isolation is free on every plan: EU visitors' pageviews route to EU servers wher
 the IP is stripped before anything reaches US infrastructure. Retention is
 "forever". 75 sites at the million-pageview tier.
 
-**Where it beats us:** track record and EU isolation. They've been doing this for
-years, they've been audited by buyers with real requirements, and the EU routing
-is a thoughtful piece of engineering that we don't have.
-
 **The cost:** $600 a year at a million, no plan below 100,000 pageviews (so a
 small blog pays $150), and the product is closed - "Fathom Lite" on GitHub is MIT
 but has had no code change since January 2023.
@@ -156,9 +144,8 @@ but has had no code change since January 2023.
 Free, MIT since 2020, self-hostable in two containers, and $20 a month on Cloud
 Pro with no annual discount - which stays $20 all the way to a million events.
 
-**Where it beats us:** the license. MIT is more permissive than our AGPL, full
-stop. If you want to embed, fork or resell without the network-source obligation,
-Umami lets you and we don't.
+MIT is more permissive than AGPL. You can embed, fork or resell it without the
+network-source obligation.
 
 **The cost:** the unit counts each stored event property, so property-heavy sites
 multiply fast. And their FAQ says Cloud has email reports and a streaming API the
@@ -169,8 +156,6 @@ self-hosted build doesn't.
 $540 a year at a million on Standard, unlimited seats, unlimited retention, 50
 sites, German company.
 
-**Where it beats us:** a German vendor at a low price.
-
 **The cost:** Standard has no funnels and no teams - those start on Plus at
 $1,590 at a million. Product is closed; the Go tracking library is AGPL.
 
@@ -178,8 +163,6 @@ $1,590 at a million. Product is closed; the Go tracking library is AGPL.
 
 Dutch, EU-hosted, one of the tidier dashboards in the category. $600 a year at a
 million.
-
-**Where it beats us:** EU hosting and a calm interface.
 
 **The cost:** extra seats are $200 a year each beyond the first, and the
 self-serve plan stops at 2.5 million a month.
@@ -189,8 +172,7 @@ self-serve plan stops at 2.5 million a month.
 A one-person project, EUPL-1.2, hosted free "for reasonable public usage" and
 funded by donations. Philosophically the closest thing here to us.
 
-**Where it beats us:** it's free, and its GDPR page is the most careful writing on
-the subject in this whole category - including "I am not a lawyer." Ours is at
+Its GDPR page is the most careful writing on the subject in this whole category - including "I am not a lawyer." Ours is at
 [GDPR-friendly analytics](/gdpr-compliant-analytics/), hedged for the same reason.
 
 **The cost:** it's explicitly not for millions of pageviews a day, and the feature
@@ -200,8 +182,6 @@ set is small.
 
 Free, [cookieless](/cookieless-analytics/), trivial to switch on if you're already
 behind Cloudflare.
-
-**Where it beats us:** the price, and zero setup.
 
 **The cost:** shallow reporting, no real goals or custom events, no export, and no
 way to take your history anywhere.
@@ -213,11 +193,6 @@ unlimited team members, unlimited custom properties, and a million pageviews and
 custom events a month between them, kept with no time limit. Cookieless, AGPL-3.0-or-later, one Go
 binary on SQLite that runs on [a small VPS](/docs/self-hosting/#how-big-a-server). The API, funnels, custom properties,
 webhooks, the MCP server and raw event export are in every plan and every build - the API package has no plan check in it at all.
-
-**Where we lose:** no EU hosting, no SSO or SAML, no mobile SDKs, no session
-replay, no heatmaps, no A/B testing, no cohort or retention report. Our script is
-3,650 bytes gzipped against Plausible's 1,285. And we launched in 2026, so we
-have no track record - which is a real risk and you should price it in.
 
 ## Free Google Analytics alternatives
 
@@ -240,7 +215,7 @@ if the interface is the problem, run something readable alongside it. Nothing in
 this list replaces the Google Ads connection.
 
 **An EU company with an EU data requirement.** Plausible, Matomo Cloud, Simple
-Analytics or Fathom's EU isolation. Not us, unless you self-host in the EU.
+Analytics or Fathom's EU isolation.
 
 **A freelancer or agency with a lot of client sites.** This is where per-site
 pricing bites hardest. Fathom includes 50 sites below a million pageviews and 75 at a million

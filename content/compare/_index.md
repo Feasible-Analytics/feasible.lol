@@ -1,14 +1,14 @@
 ---
 title: "Feasible compared"
-description: "Feasible next to Google Analytics, Plausible, Fathom, Matomo, Simple Analytics and Umami. Published prices, real limits, and where each one wins."
+description: "Feasible next to Google Analytics, Plausible, Fathom, Matomo, Simple Analytics and Umami. Published prices and real limits, with the date we read them."
 lede: "Six head-to-heads and one price ladder. Every competitor number comes from their own pricing page, with the date we read it."
 weight: 40
 checked: 2026-09-03
 ---
 
 Analytics companies count different things. A pageview, event, datapoint, and
-hit can all move the bill differently. These comparisons show the real unit,
-the real price, and where each product wins.
+hit can all move the bill differently. These comparisons show the real unit
+and the real price.
 
 Start with [the whole price ladder](/compare/pricing/) if you want every vendor
 at every volume in one table. Or pick the product you're weighing us against.

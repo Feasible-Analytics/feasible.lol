@@ -174,10 +174,6 @@ pageviews and custom events a month between them, kept with no time limit. Cooki
 one Go binary on SQLite that runs on [a small VPS](/docs/self-hosting/#how-big-a-server). The API, funnels, custom
 properties, webhooks and raw event export are in every plan and every build.
 
-Where we lose: no EU hosting, SSO, or SAML. No
-mobile SDKs, no session replay, no heatmaps, no A/B testing, no cohort report.
-Our script is 3,650 bytes gzipped against Plausible's 1,285. We're also new.
-
 **Best for:** people running more than one site, or more than one person, who
 want everything included and don't want a plan ladder.
 
@@ -204,7 +200,7 @@ the deepest tool here and the one with the longest institutional track record.
 
 **You want MIT.** Umami.
 
-**You want everything included for one price and you'll take a US vendor.**
+**You want everything included for one price.**
 Feasible, which is us, and we'd say that.
 
 ---

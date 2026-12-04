@@ -1,18 +1,16 @@
 ---
 title: "Feasible vs Fathom"
 seotitle: "Fathom Analytics alternative - Feasible vs Fathom"
-description: "Fathom's smallest plan is $150 a year and starts at 100,000 pageviews. Feasible is $99 for ten times that. Prices, limits and where Fathom wins."
-lede: "Fathom's smallest plan is bigger than most sites need. Here's what that costs, and the two things they do that we can't."
+description: "Fathom's smallest plan is $150 a year and starts at 100,000 pageviews. Feasible is $99 for ten times that. Prices and limits, side by side."
+lede: "Fathom's smallest plan is bigger than most sites need. Here's what that costs."
 versus: "Fathom"
 checked: 2026-09-03
 lastmod: 2026-11-20
 weight: 30
 verdict: |
-  If your visitors are in Europe and you want their data to stay there, Fathom's
-  EU isolation is free on every plan and we have no equivalent - that alone can
-  decide it. If you're a small site paying their 100,000-pageview minimum, or a
-  big one paying $600 a year, or you want the source code, we're the cheaper and
-  more open answer.
+  If you're a small site paying their 100,000-pageview minimum, or a big one
+  paying $600 a year, or you want the source code, we're the cheaper and more
+  open answer.
 faq:
   - q: "How much does Fathom cost?"
     a: >-
@@ -32,18 +30,11 @@ faq:
       MIT-licensed and still online, and Fathom says it fixes bugs in it, but it
       has had no code changes since January 2023 and it uses cookies. Feasible
       is AGPL-3.0-or-later, and the build we host is the build you can run.
-  - q: "Does Feasible have EU data isolation like Fathom?"
-    a: >-
-      No. Our server is in Montreal, Canada, Cloudmanic Labs is in Oregon, and
-      international transfers run on
-      standard contractual clauses through our DPA. Fathom routes EU visitors to
-      EU servers on every plan at no extra cost. If EU processing is a
-      requirement, buy theirs.
 ---
 
 Fathom has been doing [privacy-friendly analytics](/privacy-friendly-analytics/)
 since 2018 and has the scars to prove it. Their EU isolation work is real
-engineering that most of this market hasn't bothered with. Start there, because it's the reason to buy theirs.
+engineering that most of this market hasn't bothered with.
 
 Now the prices.
 
@@ -110,11 +101,7 @@ until you're ten times busier than that.
 | Dropped-event log with reasons | Yes | No |
 | Self-hosting | Yes, the same build we run | No |
 | Source code | AGPL-3.0-or-later | Closed |
-| EU data isolation | **No** | Yes, free on every plan |
 | Cookies on visitors | None | None |
-| Session replay, heatmaps, A/B tests | No | No |
-| SSO | No | Not published |
-| Mobile SDKs | No | No |
 | Trial | 30 days, no card | 7 days, card required |
 
 ## Open source
@@ -132,26 +119,6 @@ There's no cut-down edition and no feature held back for the paid plan. One Go
 binary, one SQLite file, nothing to tune. If we disappear, you keep running it.
 That's the point of it being there - see [open source web analytics](/open-source-web-analytics/) for the
 whole argument, including what AGPL asks of you.
-
-## Where Fathom wins
-
-**EU isolation, free on every plan.** European visitors' pageviews are routed to
-EU servers, and Fathom says the IP address is stripped inside the EU and never
-reaches their US infrastructure. We don't have this. Our server is in Montreal,
-Canada, the company is in Oregon, and our transfers run on standard contractual clauses through our DPA. If
-your legal team wants EU processing, Fathom answers that and we don't.
-
-**A longer track record.** Years more production time, a large paying customer
-base, and a company that has publicly worked through the compliance questions in
-detail. If you want the boring, proven option in this category, that's a real
-argument.
-
-**Their script is smaller than ours.** Measured with `gzip -9`:
-Fathom 2,086 bytes on September 8, 2026, Feasible 3,650 on November 27, 2026. They win it.
-
-**Their over-limit policy is good.** They don't switch your analytics off over a
-traffic spike. Neither do we - we email you, and nothing stops mid-month. We're
-not claiming an edge here; both approaches are humane.
 
 ## Data health
 
@@ -190,10 +157,9 @@ site than to read about it.
 
 ## Which one to pick
 
-Then the useful question is which part of Fathom you're replacing. If it's the EU
-isolation, don't - nothing here replaces it, and we've said so twice already. If
-it's the 100,000-pageview minimum on a site that's nowhere near 100,000, or $600
-a year at a million, that's what the table at the top has been measuring.
+The useful question is which part of Fathom you're replacing. If it's the
+100,000-pageview minimum on a site that's nowhere near 100,000, or $600 a year at
+a million, that's what the table at the top has been measuring.
 
 ## Where Feasible wins
 
@@ -202,7 +168,5 @@ and $600 a year for counting pageviews looks like a lot. You run more sites than
 a pack of 50. You want funnels, custom properties and webhooks. You want the
 source.
 
-That's it. It's not a long list, and it's mostly about the bill.
-
 More: [the whole price ladder](/compare/pricing/) across every vendor, or
-[what Feasible does](/features/) with the gaps listed.
+[what Feasible does](/features/).

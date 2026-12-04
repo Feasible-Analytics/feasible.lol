@@ -54,10 +54,7 @@ acknowledgement - an answer, or a question that moves it forward. Something that
 lands Friday evening may wait until Monday. If your account is broken and collection
 has stopped, say so in the subject line and it jumps the queue.
 
-We're not going to claim 24/7 coverage, because we don't have it, and finding that
-out during an outage is a bad way to learn it. What we do have is a support address
-that reaches the person who can deploy the fix. [More on what small means, in both
-directions](/about/).
+The support address reaches the person who can deploy the fix.
 
 ## The other addresses
 
@@ -71,12 +68,12 @@ want to track the fix. Feature requests are welcome there too. Don't put account
 details, API keys or anything private in a public issue; that's what the email is
 for.
 
-**Security problems** go to [help@feasible.lol](mailto:help@feasible.lol) as well - not to a public issue, please. [How we handle them, and what we don't have](/security/).
+**Security problems** go to [help@feasible.lol](mailto:help@feasible.lol) as well - not to a public issue, please. [How we handle them](/security/#reporting-a-vulnerability).
 
 ## Feature requests
 
 Send them. We read all of them and we say no to a lot of them, usually with a reason.
 
-Feasible is a small product - one page, the numbers most people look at, and not much else. Some of the things people ask for are things we've decided
+Feasible is a small product - one page, the numbers most people look at. Some of the things people ask for are things we've decided
 not to build, and you'll get told that straight rather than "it's on the roadmap."
 When something does ship, it goes on [the changelog](/changelog/).

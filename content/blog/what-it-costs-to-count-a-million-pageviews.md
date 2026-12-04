@@ -45,15 +45,13 @@ Then bandwidth. Our tracking script is 3,650 bytes gzipped, 7,645 raw. Assume a 
 
 Storage and bandwidth aren't what you're paying for: 3.5 GB of data a year and about 1 GB a month of script transfer. Memory is the one number we can't give you yet, so we're not going to tell you which row to buy.
 
-To be clear, we run one server today, in Montreal, and a reboot there is an outage. Ingest is built as a separate process from the app so it can move to its own machines, and running more than one of each is a redundancy bill. It isn't a large one, and it doesn't scale with your pageviews the way an invoice does.
+Ingest is built as a separate process from the app so it can move to its own machines, and running more than one of each is a redundancy bill. It isn't a large one, and it doesn't scale with your pageviews the way an invoice does.
 
 ## Other architectures cost more
 
-This is the caveat, and it cuts against us in one place.
-
 Plausible's Community Edition runs three containers - their application, PostgreSQL and ClickHouse - and their README asks for "at least 2 GB of RAM" ([github.com/plausible/community-edition](https://github.com/plausible/community-edition), checked September 3, 2026). ClickHouse's own documentation recommends **32 GB** and warns that below 16 GB "you may experience various memory exceptions because default settings do not match this amount of memory" ([clickhouse.com/docs/operations/tips](https://clickhouse.com/docs/operations/tips), checked September 3, 2026).
 
-That's not a knock on either. ClickHouse is a column store, and column stores are extraordinary at the queries analytics asks. On ClickBench - ClickHouse's own benchmark, built on 100 million real pageview rows - ClickHouse stores a row in 145 bytes where SQLite takes 758. If we told you SQLite was more efficient on disk, we'd be lying to you by a factor of 5.2.
+That's not a knock on either. ClickHouse is a column store, and column stores are extraordinary at the queries analytics asks.
 
 What SQLite buys us isn't bytes. It's that there's one file, one process, nothing to tune, no cluster to keep quorate, and a backup that's a file copy. On a small machine, that's worth more than compression.
 

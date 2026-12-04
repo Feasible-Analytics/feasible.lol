@@ -87,12 +87,6 @@ Your own client count will differ. Put it in the
 traffic and the people who need a login, and it runs the same math for every
 vendor.
 
-**Where we aren't cheaper.** If every client site you run adds up to less than
-10,000 pageviews a month, Pirsch Standard is $60 a year for up to 50 sites.
-That's less than $99, and you should take it. GA4 is free at any size. You pay
-for it with a consent banner on every client site and a fresh property for each
-one. And past a million pageviews a month in all, we don't publish a price.
-
 ## Each client sees their own site and nothing else
 
 There are two ways to show a client their numbers, and neither costs a seat.

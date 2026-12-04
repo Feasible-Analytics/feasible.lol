@@ -1,19 +1,15 @@
 ---
 title: "Feasible vs Matomo"
 seotitle: "Feasible vs Matomo - price, hits vs pageviews, features"
-description: "Matomo Cloud is $2,040 a year at a million hits - and hits aren't pageviews. Feasible is $99. Matomo also does far more than we do. Both, explained."
-lede: "Matomo does much more than Feasible, and charges about twenty times as much. Whether that's a good trade depends entirely on which reports you open."
+description: "Matomo Cloud is $2,040 a year at a million hits - and hits aren't pageviews. Feasible is $99. The prices and the units, explained."
+lede: "Matomo charges about twenty times as much as Feasible at a million a month. Whether that's a good trade depends entirely on which reports you open."
 versus: "Matomo"
 checked: 2026-09-03
 lastmod: 2026-11-20
 weight: 40
 verdict: |
-  Matomo is the right answer if you need depth - heatmaps, session recording,
-  A/B testing, custom dimensions, hundreds of segments, server-log import, an
-  on-premise deployment with a support contract. We have none of that, and no
-  amount of price difference substitutes for a report you need. If you
-  open a dashboard to see traffic, sources and conversions, Matomo is a very
-  large tool for that job and a very large bill.
+  If you open a dashboard to see traffic, sources and conversions, Matomo is a
+  very large tool for that job and a very large bill.
 faq:
   - q: "What is a hit in Matomo, and why does it matter?"
     a: >-
@@ -31,21 +27,12 @@ faq:
       testing and form analytics are proprietary premium plugins sold as
       On-Premise bundles starting at $3,300 a year. Feasible's self-hosted build
       has every feature and no license key.
-  - q: "What does Matomo do that Feasible doesn't?"
-    a: >-
-      A lot. Heatmaps, session recording, A/B testing, form analytics, a tag
-      manager, server-log import, custom dimensions, visitor profiles, cohort
-      analysis, SSO and mobile SDKs. We have none of those. If any of them is on
-      your list, Matomo is the answer.
 ---
 
-Matomo has been going since 2007 and does more than everything else in this
-comparison combined. Heatmaps. Session recording. A/B testing. Form analytics.
-A tag manager. Custom dimensions, roll-up reporting, a server-log importer, a
-plugin marketplace, on-premise deployments with real support contracts.
-
-We do none of that. Read the concession section before you read the prices,
-because on features this isn't close.
+Matomo has been going since 2007, and it's a big product. Heatmaps. Session
+recording. A/B testing. Form analytics. A tag manager. Custom dimensions, roll-up
+reporting, a server-log importer, a plugin marketplace, on-premise deployments
+with real support contracts.
 
 ## Price
 
@@ -153,48 +140,15 @@ have to live somewhere. It's still 46 KB on every page load.
 | Tracking script (gzipped) | 3,650 bytes | 46,323 bytes |
 | Cookies on visitors | None | Yes by default, can be disabled |
 | Funnels | Yes, in the plan | Yes (in Cloud; a paid bundle on-premise) |
-| Heatmaps | **No** | Yes (in Cloud; a paid bundle on-premise) |
-| Session recording | **No** | Yes (in Cloud; a paid bundle on-premise) |
-| A/B testing | **No** | Yes (in Cloud; Enterprise bundle on-premise) |
-| Form analytics | **No** | Yes (in Cloud; a paid bundle on-premise) |
-| Tag manager | **No** | Yes |
-| Server-log import | **No** | Yes |
-| Cohort / retention report | **No** | Yes |
-| SSO | **No** | Yes |
-| Mobile SDKs | **No** | Yes |
 | Webhooks | Yes | No |
 | MCP server | Built in | No |
 | Dropped-event log with reasons | Yes | No |
 | License | AGPL-3.0-or-later | GPL-3.0-or-later (core) |
 | Self-host cost | Free, every feature | Free core, $3,300/yr for the cheapest premium bundle |
 
-## Where Matomo wins
-
-Almost everywhere on features, and it isn't close.
-
-**Depth.** Visitor logs, visitor profiles, custom dimensions, hundreds of
-segments, ecommerce reporting, goal attribution across dozens of models,
-roll-up reporting across properties. If someone in your organization asks a
-question you didn't anticipate, Matomo probably answers it. We probably don't.
-
-**The premium plugins.** Heatmaps, session recording, A/B testing and form
-analytics are things we don't have and haven't announced. If any of them is on
-your list, this comparison is over.
-
-**Enterprise fit.** SSO, on-premise deployment with a paid support contract,
-twenty years of compliance paperwork, and the fact that public-sector
-procurement in Europe already knows the name. We have none of that either.
-
-**A lighter copyleft license.** Matomo's core is GPL-3.0. Ours is AGPL-3.0 - same family, but AGPL adds a network clause GPL doesn't have. On that specific
-axis Matomo asks less of you than we do, and it's worth knowing if your
-company's policy cares.
-
-**Your data sits in Europe** on Matomo Cloud. Ours sits in Montreal, Canada,
-and the company is in Oregon.
-
 ## Where Feasible wins
 
-Matomo has more reports than we do by a wide margin. It doesn't have this one.
+Matomo has a lot of reports. It doesn't have this one.
 
 Feasible counts every event it drops and gives each drop a named reason - `bot`,
 `datacenter_ip`, `referrer_spam`, `outdated_browser`, `automation`,
@@ -218,7 +172,7 @@ If what you look at is traffic, pages, sources, countries, devices, goals and
 funnels - and you'd like the bill to be $99 and the server to be one file - then
 the twenty-times difference is buying you reports you don't open.
 
-That's the whole pitch. Matomo is a bigger tool. Some people need a bigger tool.
+That's the whole pitch.
 
 More: [the whole price ladder](/compare/pricing/), or
-[what's in Feasible](/features/) with the gaps listed plainly.
+[what's in Feasible](/features/).

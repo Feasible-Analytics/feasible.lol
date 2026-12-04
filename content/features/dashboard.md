@@ -7,10 +7,8 @@ weight: 10
 shot: "app/dashboard-light.png"
 shotAlt: "The Feasible dashboard: six metric tiles reading 298.8k unique visitors, 450.6k total visits, 1.7M total pageviews, 3.77 views per visit, 43% bounce rate and 6m 59s visit duration, a line graph of four weeks with a dashed previous-period line, above Sources and Pages cards."
 note: |
-  You can't rearrange it. There's no widget grid, no saved layouts and no
-  custom-metric builder - every account sees the same dashboard. Scroll depth,
-  time on page, exit rate and the revenue metrics never appear in the tiles or
-  the drawer's columns either; they're in the query engine and the API instead.
+  Scroll depth, time on page, exit rate and the revenue metrics aren't in the
+  tiles or the drawer's columns. They're in the query engine and the API.
 ---
 
 Six numbers. One graph. Five reports. Click any row to filter the page.

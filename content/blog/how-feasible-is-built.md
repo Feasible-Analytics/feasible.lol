@@ -120,7 +120,7 @@ Same browser, same day, same number. The next day it's a different number, and r
 
 I want to be exact about what this is. It's pseudonymous, not anonymous. Someone who only has the database can't turn a number back into a person. But whoever holds the deployment secret can derive a past day's key and test guesses of an IP and user agent against the stored hashes. Daily keys aren't stored, but they can be recomputed. If you self-host, that secret is yours and nobody else's.
 
-It also costs you things. There's no returning-visitor rate and no cohorts. Daily visitors don't add up to weekly visitors. An office behind one address, all on the same browser version, can count as one person.
+It also costs you things. Daily visitors don't add up to weekly visitors. An office behind one address, all on the same browser version, can count as one person.
 
 I think that's the right trade for a traffic counter. You should know it's a trade.
 
@@ -166,10 +166,6 @@ Keep the scale in mind, though. A site with a million pageviews a month sends un
 **SQLite isn't compact.** A column store would hold the same events in far fewer bytes. I gave that up for one file, one process and nothing to tune.
 
 **I haven't measured a minimum server.** The benchmark records throughput, disk and read times. It doesn't record memory. So I don't publish a minimum, and the laptop numbers above are laptop numbers.
-
-**The hosted service is one server.** It's in Montreal. There's no EU region. Releases are still numbered 0.0.x, and they ship often.
-
-**The script isn't the smallest.** It's 3,650 bytes gzipped. The build fails if it grows past 3.75 KiB. Others are smaller.
 
 ## Try it
 

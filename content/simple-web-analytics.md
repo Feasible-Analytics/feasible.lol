@@ -66,44 +66,6 @@ rate, total revenue, average revenue, revenue per visitor.
 That is the complete list. Revenue is credited to the source that started the
 visit, so Stripe doesn't become your best marketing channel.
 
-## What we left out, on purpose
-
-- **No session replay.** No watching an individual move around a page.
-- **No heatmaps.**
-- **No A/B testing.**
-- **No cohort or retention report.**
-- **No saved segments.** Filters are in the URL; a link is the segment.
-- **No mobile SDKs.** Websites only.
-- **No SSO or SAML.** The team settings page says so on screen.
-
-These are product decisions, not a backlog.
-
-## Who shouldn't use Feasible
-
-**You need to follow one person over weeks and devices.** We don't have an
-identifier that survives midnight UTC. Lifetime value and returning-visitor
-cohorts aren't things we can give you.
-
-**You run a large paid-media operation on Google Ads.** GA4's integration with
-Google's own ad platform is useful and we have nothing like it. If your
-job is optimizing ad spend inside Google's stack, stay where you are.
-
-**You want session recordings or heatmaps.** Different category. Microsoft
-Clarity does it free, uses cookies, and needs consent in the EU.
-
-**You need SSO/SAML for procurement.** We don't have it today.
-
-**You need product analytics** - event autocapture across a logged-in app, user
-paths by account, or feature-adoption cohorts. That's a different tool. PostHog
-and Matomo both go deeper there.
-
-**You need EU-only data residency as a hard requirement.** We're a US company in
-Oregon, our server is in Montreal, Canada, and there's no EU region.
-[Self-hosting](/open-source-web-analytics/) solves it; our hosted service
-doesn't.
-
-If any of those describe you, choose another tool.
-
 ## What it costs
 
 $9.99 a month or $99 a year. Unlimited sites, teammates, and properties. One

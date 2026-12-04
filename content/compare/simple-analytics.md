@@ -2,17 +2,14 @@
 title: "Feasible vs Simple Analytics"
 seotitle: "Feasible vs Simple Analytics - price, seats, limits"
 description: "Simple Analytics is $600 a year at a million datapoints and $200 a year per extra seat. Feasible is $99 flat with unlimited users. Compared."
-lede: "Simple Analytics keeps your data in the Netherlands, which we can't. It also charges per seat, which adds up faster than the sticker suggests once you're a team."
+lede: "Simple Analytics charges per seat, which adds up faster than the sticker suggests once you're a team."
 versus: "Simple Analytics"
 checked: 2026-09-03
 lastmod: 2026-11-23
 weight: 50
 verdict: |
-  If your data has to stay in the EU, Simple Analytics hosts in the Netherlands
-  and we host in Montreal, Canada - that's the whole decision, and price
-  shouldn't move you. If you're a team, the per-seat pricing is where this gets
-  expensive: five people at a million a month is $1,400 a year there and $99
-  here.
+  If you're a team, the per-seat pricing is where this gets expensive: five
+  people at a million a month is $1,400 a year there and $99 here.
 faq:
   - q: "What is a datapoint in Simple Analytics?"
     a: >-
@@ -30,18 +27,16 @@ faq:
     a: >-
       In the Netherlands, so inside the EU. Feasible is hosted in Montreal,
       Canada, by Cloudmanic Labs, a company in Oregon, with international transfers handled by
-      standard contractual clauses through our DPA. If EU residency is a hard
-      requirement, that decides it.
+      standard contractual clauses through our DPA.
   - q: "Does Simple Analytics have a free plan?"
     a: >-
       Yes - five websites, one user, 30 days of retention, and a badge on your
-      site. We don't have a free plan; we have a 30-day trial that takes no
-      card.
+      site. Feasible has a 30-day trial that takes no card.
 ---
 
 Simple Analytics has been at this since 2018, keeps everything in the
 Netherlands, and has a free plan that's usable if you don't mind the
-badge. Two of those three are things we can't offer.
+badge.
 
 Here's the rest of it.
 
@@ -115,7 +110,6 @@ like one, described under the table below.*
 | Extra seats | $0 | $200/yr each, on annual billing |
 | Sites | Unlimited | 10 on the paid plan |
 | Retention | Unlimited | 3 years |
-| Free plan | No - 30-day trial, no card | Yes, with a badge and 30-day retention |
 | Data location | Montreal, Canada | Netherlands |
 | Cookies on visitors | None | None |
 | Funnels | Yes, one visit, in order | Multi-step goals, not tied to one visit |
@@ -126,10 +120,6 @@ like one, described under the table below.*
 | Dropped-event log with reasons | Yes | No |
 | Self-hosting | Yes, the same build we run | No |
 | Source code | AGPL-3.0-or-later | Closed |
-| Session replay, heatmaps, A/B tests | No | No |
-| Cohort / retention report | No | No |
-| SSO | No | Not on their pricing page |
-| Mobile SDKs | No | No |
 | Trial | 30 days, no card | 14 days, no card |
 
 **About funnels.** On Simple Analytics' paid plan a goal can have several
@@ -190,32 +180,13 @@ Both are one paste into your `<head>`, so run them side by side for a week befor
 you cancel anything. Two tools counting the same traffic never agree exactly,
 and it's better to see that on your own site than read about it.
 
-## Where Simple Analytics wins
-
-**EU hosting.** Their data stays in the Netherlands. Ours is in Montreal,
-Canada, Cloudmanic Labs is in Oregon, and our international transfers run on standard contractual clauses
-through our DPA. If EU residency is a requirement, that's the end of the
-conversation and you should buy theirs.
-
-**A real free plan.** Five websites, one user, 30 days of retention, a badge on
-your site. If you just want to know whether anyone visited, that's free forever
-and we don't have an equivalent. Our answer is a 30-day trial with no card.
-
-**A longer track record.** They've been running since 2018 with a stable
-product. We launched this year. If you want the option that has already survived
-a few years of other people's edge cases, that's a fair reason.
-
-**They take Bitcoin.** We don't. Small thing, but if it matters to you it
-matters.
-
 ## Where Feasible wins
 
 You have more than one person. You have more than ten sites. You want webhooks,
 or a funnel that follows one visit through its steps. Or you want the source code, because a hosted-only product is a company you're betting
 on rather than software you own.
 
-At one user, one site, low traffic and EU hosting required, buy theirs. Past
-that, the gap is $99 against $200 to $1,200, plus $200 for each extra person.
+The gap is $99 against $200 to $1,200, plus $200 for each extra person.
 
 More: [the whole price ladder](/compare/pricing/), or
-[what Feasible does](/features/), gaps included.
+[what Feasible does](/features/).

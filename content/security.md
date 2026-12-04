@@ -1,14 +1,11 @@
 ---
 title: "Security"
 seotitle: "Security - what Feasible does"
-description: "Two-factor authentication, session revocation, per-account databases, and an IP address that never reaches disk. What we do, and what we don't have."
-lede: "What we protect, how we protect it, and what we do not have."
+description: "Two-factor authentication, session revocation, per-account databases, and an IP address that never reaches disk. What we do, and how."
+lede: "What we protect, and how we protect it."
 ---
 
-Security pages are usually a wall of certification logos. We don't have any, so this
-is a list of mechanisms instead. Everything below is in the software today. The
-[list of things we don't have](#what-we-dont-have) is at the bottom, and it's a real
-list.
+Everything below is in the software today.
 
 ## Signing in
 
@@ -62,7 +59,7 @@ party per pageview, ever. Source favicons in the dashboard are proxied through o
 own origin, so a referring site never learns you were reading about it.
 
 Where the data lives: **a server in Montreal, Canada.** The company is in Newberg,
-Oregon. There's no EU region - we won't claim one. Everyone we rely on to run the service is named on the
+Oregon. Everyone we rely on to run the service is named on the
 [sub-processors list](/legal/subprocessors/).
 
 ## Shared dashboards
@@ -99,23 +96,6 @@ crashed worker resumes it rather than leaving your data in limbo.
 
 Export works in every account state, including after you've stopped paying, so you can
 take your data out first. That's on purpose.
-
-## What we don't have {#what-we-dont-have}
-
-Read this part. It's the reason the page exists.
-
-- **No SOC 2 report. No ISO 27001 certificate. No third-party penetration test.** Not
-  "in progress" - we don't have them. If your procurement process requires one, we
-  won't pass it, and you should know that now rather than in week six.
-- **No bug bounty program.** We don't pay for reports. We do read every one and we'll
-  credit you if you want the credit.
-- **No SSO or SAML.** It isn't built. When it is, it'll be in the one plan like
-  everything else, not sold as an enterprise tier.
-- **No uptime guarantee.** There's no SLA on this plan and the terms say so. We
-  monitor the service and we'd rather it be boring than promise a number we can't
-  underwrite at $99 a year.
-- **We're a small company.** [What that buys you and what it costs you](/about/) is
-  written out plainly.
 
 ## Reporting a vulnerability
 

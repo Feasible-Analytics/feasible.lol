@@ -8,7 +8,7 @@ shotAlt: "The email reports settings screen, showing a weekly report enabled wit
 note: |
   Alerts are checked every 10 minutes and capped at two per site per day, so
   this is a heads-up, not a pager. Delivery is email or a Slack incoming
-  webhook. There's no SMS, push notification, or PagerDuty integration.
+  webhook.
 ---
 
 Schedule a report. Get an alert when traffic changes. Send either one by email,

@@ -62,8 +62,6 @@ to the next.
 
 **The same person on two sites counts twice.** The domain is part of the hash.
 
-If you need to follow one person across weeks and devices, choose another tool.
-
 ## Pseudonymous, not anonymous
 
 The visitor number is **pseudonymous**. It started with personal data, even
@@ -86,13 +84,6 @@ Feasible's measured 3,650 on November 27, 2026.
 
 **Other privacy-friendly tools** also avoid cookies and cross-site identity. The
 main differences are price and limits. [Compare them](/compare/pricing/).
-
-## Where we're not the best answer
-
-Feasible is run from Oregon on a server in Montreal, Canada, with no EU region.
-If EU-only hosting is required, self-host it or choose
-an EU-hosted product. We also have no SSO, SAML, mobile SDKs, or report that
-follows one person over time.
 
 ---
 
