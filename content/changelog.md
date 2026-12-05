@@ -8,6 +8,19 @@ updated: 2026-12-04
 
 ## December 2026
 
+### December 4 - revenue says what imported history leaves out
+
+Imported history comes in as daily counts with no amounts. So when your range reaches back into an
+import, a revenue goal's conversions include the imported purchases, but its revenue can only add up
+the purchases Feasible collected itself. Nothing said so.
+
+Now the Goals card says it under the total: "Leaves out 6,152 imported conversions: imports carry no
+revenue". The Stats API and the MCP tools return the count as `meta.imported_without_revenue`, with
+an `imported_revenue` warning on each revenue metric. The totals haven't changed, and a range with
+no imported days looks exactly as before.
+
+[The change on GitHub](https://github.com/Feasible-Analytics/app.feasible.lol/pull/375) · v0.0.83
+
 ### December 4 - revenue in another currency is shown, not dropped
 
 A revenue goal adds up its money in the goal's currency. Revenue that came in a different currency
