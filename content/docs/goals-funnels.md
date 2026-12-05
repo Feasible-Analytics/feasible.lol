@@ -152,6 +152,11 @@ Three consequences worth knowing:
   "€50.00 not counted: no exchange rate into USD".
 - Rounding happens once, on the total - not on every event and then again on the sum.
 
+Imported history carries counts, not amounts. A revenue goal's conversions include imported
+purchases, but its revenue can only add up the ones Feasible collected, so the **Goals** tab says how
+many it leaves out: "Leaves out 6,152 imported conversions: imports carry no revenue". The API returns
+the same count as [`meta.imported_without_revenue`](/docs/api/#currency).
+
 {{< callout title="Stripe will never be your best marketing channel" >}}
 Revenue is credited to the source that started the visit, not to the last page before payment. So
 your payment provider never shows up in your sources report, even though visitors come back through
