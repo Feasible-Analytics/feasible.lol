@@ -8,6 +8,21 @@ updated: 2026-12-04
 
 ## December 2026
 
+### December 4 - revenue in another currency is shown, not dropped
+
+A revenue goal adds up its money in the goal's currency. Revenue that came in a different currency
+only counted when an exchange rate was stored, and none is stored by default. Those purchases still
+counted as conversions, but their money was left out of the goal's revenue, and nothing said so.
+
+Now the Goals card shows that money under the total, in its own currency: "€50.00 not counted: no
+exchange rate into USD". The Stats API and the MCP tools return the same amounts as
+`meta.unconverted_revenue`, and their missing-rate warning now gives the amounts too. Revenue in one
+currency, and revenue with a stored rate, add up exactly as before.
+
+Thanks to @arhuman (KwalitAI) for the report.
+
+[The change on GitHub](https://github.com/Feasible-Analytics/app.feasible.lol/pull/374) · v0.0.82
+
 ### December 4 - wrong passwords in settings are limited
 
 Settings now limit wrong password attempts when you confirm a change. Changing your password,
