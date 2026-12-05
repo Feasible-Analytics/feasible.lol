@@ -258,6 +258,28 @@ covers the current period, not the comparison, and it's absent when nothing was 
 that money in a total, run the query again with its currency. There's no combined total across
 currencies.
 
+Imported history carries counts, not amounts, so a revenue figure can only add up the events
+Feasible collected. When a query with `"include": {"imports": true}` reaches into imported days, the
+answer says how many imported events that leaves out:
+
+```
+"meta": {
+  "metric_warnings": {
+    "total_revenue": {
+      "code": "imported_revenue",
+      "warning": "revenue covers natively collected events only: imported history carries no revenue, so the 6152 imported events in this range are not in this figure"
+    }
+  },
+  "imported_without_revenue": 6152
+}
+```
+
+`meta.imported_without_revenue` is how many imported events the answer counted that no revenue
+figure includes. It covers the current period, not the comparison, and it's absent when the answer
+took in no imported days. A metric carries one warning, so when revenue in another currency was also
+left out, `missing_rate` is the one you see, and the count is still in
+`meta.imported_without_revenue`.
+
 A comparison uses the same currency as the current period, so a week of dollars is never set against
 a week of euros.
 

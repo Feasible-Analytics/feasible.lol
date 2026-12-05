@@ -112,6 +112,10 @@ every non-realtime query**, so your charts show one continuous history. **The qu
 out unless you ask** - send `"include": {"imports": true}` - so an integration's number can never
 change the day an import finishes.
 
+Imported history holds counts, not amounts. An imported purchase counts as a conversion on a revenue
+goal and adds nothing to its revenue, and the **Goals** tab says how many imported conversions a
+revenue total leaves out. [More on revenue](/docs/goals-funnels/#revenue).
+
 Nothing is merged or de-duplicated - uploading the same file twice creates two imports and counts it
 twice. Deleting an import removes the history it brought in, and nothing else, which is also
 how you undo that.
