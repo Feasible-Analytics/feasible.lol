@@ -147,8 +147,9 @@ Three consequences worth knowing:
   euros: [its tools](/docs/mcp/#the-tools) take the same field. Run it again with the next code to
   see that currency's money.
 - Once you've named a currency, revenue in the others is left out of that total, and the answer
-  carries a warning saying how many events were left out and in which currencies, so nothing drops
-  out silently.
+  carries the amount left out in each currency, so nothing drops out silently. A revenue goal is
+  totalled in its own currency, and the **Goals** tab shows the rest under the goal's revenue:
+  "€50.00 not counted: no exchange rate into USD".
 - Rounding happens once, on the total - not on every event and then again on the sum.
 
 {{< callout title="Stripe will never be your best marketing channel" >}}

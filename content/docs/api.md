@@ -237,9 +237,26 @@ or another of those codes, to the request
 ```
 
 **Nothing is converted.** Feasible doesn't fetch exchange rates, so each currency is totalled on its
-own. Ask for `EUR` and you get the euros. Revenue in the other currencies is left out, and
-`meta.metric_warnings` says how many events were left out and which currencies they were in. To see
-all of it, run the query once per currency. There's no combined total across currencies.
+own. Ask for `EUR` and you get the euros. Revenue in the other currencies is left out of the total,
+and the answer says how much:
+
+```
+"meta": {
+  "metric_warnings": {
+    "total_revenue": {
+      "code": "missing_rate",
+      "warning": "2 events carrying 50.00 USD were left out because no exchange rate into EUR is stored"
+    }
+  },
+  "unconverted_revenue": [{ "currency": "USD", "events": 2, "revenue": 5000 }]
+}
+```
+
+`meta.unconverted_revenue` has one entry per currency left out, in alphabetical order: how many
+revenue events carried it, and their sum in hundredths of that currency, so 5000 is 50.00 USD. It
+covers the current period, not the comparison, and it's absent when nothing was left out. To see
+that money in a total, run the query again with its currency. There's no combined total across
+currencies.
 
 A comparison uses the same currency as the current period, so a week of dollars is never set against
 a week of euros.
