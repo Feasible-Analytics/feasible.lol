@@ -19,6 +19,21 @@
           class="btn btn-secondary mt-5 !py-2.5 !text-sm feasible-event-name=register-click feasible-event-location=footer"
           >Start free</a
         >
+        {{/* Our own copy of Product Hunt's badge, so no page asks Product Hunt
+             for anything, and without the live vote count theirs carries. */}}
+        <a
+          href="https://www.producthunt.com/products/feasible-2?launch=feasible-2"
+          rel="noopener"
+          class="mt-5 block w-fit"
+        >
+          <img
+            src="/images/product-hunt-badge.svg"
+            alt="Find Feasible on Product Hunt"
+            width="172"
+            height="43"
+            loading="lazy"
+          />
+        </a>
       </div>
 
       {{- range where .Site.Menus.footer "Parent" "" }}
