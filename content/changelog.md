@@ -3,10 +3,21 @@ title: "Changelog"
 seotitle: "Changelog - what's shipped in Feasible"
 description: "What changed in Feasible, newest first and grouped by month: what you can do now that you couldn't before."
 lede: "What's changed, newest first. Each entry names the release, for anyone self-hosting."
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ## December 2026
+
+### December 5 - goals load on very busy sites
+
+Goals now load on very busy sites. Over 28 days or 12 months, a site with tens of millions of events
+showed an error in the Goals panel instead of its goals.
+
+Event goals are now counted from the daily summaries in one pass, and twelve-month totals come from
+whole days instead of every raw event. Goals are counted the same way. They just arrive in a few
+seconds now.
+
+[The change on GitHub](https://github.com/Feasible-Analytics/app.feasible.lol/pull/376) · v0.0.84
 
 ### December 4 - revenue says what imported history leaves out
 
