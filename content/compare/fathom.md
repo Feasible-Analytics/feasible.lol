@@ -91,7 +91,7 @@ until you're ten times busier than that.
 | Billing unit | Pageviews + custom events | Pageviews + custom events |
 | Sites | Unlimited | 50 included, 75 at the 1M tier |
 | Extra sites | n/a | $100/yr per pack of 50 |
-| Team members | Unlimited, 5 roles + guests | Not published on the pricing page |
+| Team members | Unlimited, 5 roles + guests | Unlimited, admin, editor and viewer roles (December 9, 2026) |
 | Retention | Unlimited while subscribed | "Forever," while you're a customer |
 | API | Yes, 10,000 req/hr | Yes, 600 req/hr |
 | Funnels | Yes | No |

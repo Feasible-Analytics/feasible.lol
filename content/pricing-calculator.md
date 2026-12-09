@@ -61,7 +61,8 @@ checked, you see both prices. A range is honest. A number we made up isn't.
 **Teammates means people besides you.** Plausible, Umami and Matomo cap "team
 members", and we read that as people besides the account owner, because
 Plausible's one-site plan has none. Simple Analytics includes one user and
-charges $200 a year for each extra. Fathom doesn't publish a limit.
+charges $200 a year for each extra. Fathom has no limit: its pricing page added
+unlimited team members on every plan, which we read on December 9, 2026.
 
 **Sites can cost extra.** Fathom includes 50 sites up to 500,000 pageviews and
 75 at a million, and sells more in packs of 50 for $100 a year, up to 15 packs.

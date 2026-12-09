@@ -18,7 +18,7 @@
 # Created: 2026-09-03
 # Copyright (c) 2026 Cloudmanic Labs, LLC. All rights reserved.
 
-checked: 2026-11-20
+checked: 2026-12-09
 
 # ------------------------------------------------------------------
 # The hero chart on the home page.
@@ -55,6 +55,11 @@ hero:
 #
 # `tiers` are annual USD at 10k / 100k / 1M / 5M / 10M pageviews a month.
 # `null` means the vendor does not offer that volume.
+#
+# Paying month to month costs more. Plausible, Fathom, Simple Analytics,
+# Pirsch and Matomo Cloud each price a year at ten times their monthly price,
+# and we price $99 a year against $9.99 a month. Umami Cloud bills monthly
+# only. Read December 9, 2026.
 # ------------------------------------------------------------------
 volumes: ["10k", "100k", "1M", "5M", "10M"]
 
@@ -106,9 +111,14 @@ plans:
     tiers: ["$150", "$150", "$600", "$1,400", "$2,000"]
     unit: "pageviews + custom events"
     sites: "50 below 1M, 75 at 1M"
-    seats: "Not published"
-    retention: "Forever"
-    note: "Smallest plan is 100,000 pageviews, so a small site pays that price."
+    seats: "Unlimited"
+    seats_checked: 2026-12-09
+    retention: "Unlimited"
+    retention_checked: 2026-12-09
+    note: >-
+      Smallest plan is 100,000 pageviews, so a small site pays that price.
+      Unlimited team members on every plan is new on their pricing page
+      (December 9, 2026); before that they didn't publish a seat limit.
     source: "https://usefathom.com/pricing"
 
   - vendor: "Simple Analytics"
@@ -231,6 +241,25 @@ extras:
     price: "$200/yr"
     what: "$20 a month, or $200 a year on annual billing, per user beyond the one included."
     source: "https://www.simpleanalytics.com/pricing"
+
+  - vendor: "Cloudflare Web Analytics"
+    plan: ""
+    price: "Free"
+    what: >-
+      Cookieless. Six months of history, no custom events or UTM tags yet, and
+      data older than seven days sampled to about 10%. Ten sites when they
+      aren't proxied through Cloudflare, no limit when they are. Read December
+      9, 2026.
+    source: "https://developers.cloudflare.com/web-analytics/faq/"
+
+  - vendor: "GoatCounter"
+    plan: "Hosted"
+    price: "Free"
+    what: >-
+      Free for "reasonable public usage", funded by donations: a personal site
+      or a small-to-medium business is fine, millions of pageviews a day isn't.
+      EUPL-1.2, lightly modified. Read December 9, 2026.
+    source: "https://www.goatcounter.com/"
 
   - vendor: "Fathom"
     plan: "Extra sites"

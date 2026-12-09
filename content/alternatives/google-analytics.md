@@ -86,7 +86,7 @@ bill** - read it before comparing two prices.
 | **Feasible** | **$99** | **$99** | pageviews + events | unlimited | unlimited | none | AGPL-3.0 | unlimited |
 | [Plausible Starter](https://plausible.io/#pricing) | $190 | $690 | pageviews + events | 1 | owner only | none | AGPL-3.0 (CE) | No limit while subscribed |
 | [Plausible Business](https://plausible.io/#pricing) | $390 | $1,390 | pageviews + events | 10 | 10 | none | AGPL-3.0 (CE) | No limit while subscribed |
-| [Fathom](https://usefathom.com/pricing) | $150 | $600 | pageviews + events | 50; 75 at 1M | not published | none | closed | forever |
+| [Fathom](https://usefathom.com/pricing) | $150 | $600 | pageviews + events | 50; 75 at 1M | unlimited | none | closed | forever |
 | [Simple Analytics](https://www.simpleanalytics.com/pricing) | $200 | $600 | datapoints (pageviews + events) | 10 | 1 (+$200/yr) | none | closed | 3 years |
 | [Pirsch Standard](https://pirsch.io/pricing) | $120 | $540 | pageviews + events + 10% extensions | 50 | unlimited | none | closed | unlimited |
 | [Umami Cloud Pro](https://umami.is/pricing) | $240 | $240 | events, incl. each property | 20 | 10 | none | MIT | 2 years |
@@ -251,7 +251,7 @@ verify, then remove the old tag - is written out step by step in
 
 Prices move. If something here is out of date,
 [tell us](mailto:help@feasible.lol) and we'll fix it. Also worth reading:
-[the wider tool roundup](/web-analytics-tools/), our
+[the best web analytics tools, priced at 100k and 1M pageviews](/web-analytics-tools/), our
 [head-to-head with Google Analytics](/compare/google-analytics/),
 [Plausible alternatives](/alternatives/plausible/), and
 [what Feasible costs](/pricing/).

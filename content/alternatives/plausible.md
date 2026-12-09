@@ -49,14 +49,14 @@ Annual USD, on annual billing where offered. **The "counts" column decides the b
 | [Plausible Business](https://plausible.io/#pricing) | $390 | $1,390 | pageviews + events | 10 | 10 | AGPL-3.0 (CE) | No limit while subscribed |
 | [Umami Cloud Pro](https://umami.is/pricing) | $240 | $240 | events, incl. each property | 20 | 10 | MIT | 2 years |
 | [Pirsch Standard](https://pirsch.io/pricing) | $120 | $540 | pageviews + events + 10% extensions | 50 | unlimited | closed | unlimited |
-| [Fathom](https://usefathom.com/pricing) | $150 | $600 | pageviews + events | 50; 75 at 1M | not published | closed | forever |
+| [Fathom](https://usefathom.com/pricing) | $150 | $600 | pageviews + events | 50; 75 at 1M | unlimited | closed | forever |
 | [Simple Analytics](https://www.simpleanalytics.com/pricing) | $200 | $600 | datapoints (pageviews + events) | 10 | 1 (+$200/yr) | closed | 3 years |
 | [Matomo Cloud](https://matomo.org/pricing/) | $420 | $2,040 | **hits** | 30 | 30 | GPL-3.0 | raw data 24 months, reports forever |
 | [GoatCounter](https://www.goatcounter.com/) | $0 | n/a | pageviews | - | - | EUPL-1.2 | - |
 
 All three Plausible tiers are listed because leaving the middle one out would flatter us. Growth is $1,040 at a million and still has no custom properties, funnels or Stats API, which is why Business is the tier this page compares against: it is the first one with them.
 
-Prices read from the vendor's own pricing page on November 20, 2026. Prices change; the links are there so you can check.
+Prices read from the vendor's own pricing page on November 20, 2026, and Fathom's unlimited seats on December 9. Prices change; the links are there so you can check. For Google Analytics, Cloudflare and the rest of the field at the same two traffic levels, see [our roundup of the best web analytics tools](/web-analytics-tools/).
 
 ## Each one
 
