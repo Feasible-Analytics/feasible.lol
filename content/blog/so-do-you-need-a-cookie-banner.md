@@ -89,7 +89,7 @@ If a tool processes an IP address, even for a moment, that can be personal data 
 ## What Feasible stores
 **No cookies.** None, ever, for visitors on a tracked site.
 
-**We do use `localStorage`, for two things.** Every event is written to a small retry queue before the request goes out, so a dropped connection doesn't become a missing pageview; a successful response deletes it. And if you set `feasible_ignore` yourself, we skip you. That's storage on the device, and under Article 5(3) storage is storage. We're not going to pretend it isn't there to get a cleaner sentence.
+**We do use `localStorage`, for two things.** Every event is written to a small retry queue before the request goes out, so a dropped connection doesn't become a missing pageview; a successful response takes the event back out, and the empty queue stays. And if you set `feasible_ignore` yourself, we skip you. That's storage on the device, and under Article 5(3) storage is storage. We're not going to pretend it isn't there to get a cleaner sentence.
 
 **No visitor identifier is stored on the device at all.** The visitor hash lives on our side: a daily-rotating SipHash of user agent, IP and domain. The salt changes every UTC day and is never stored, and our reports never connect Tuesday's visitor to Wednesday's. Somebody holding both our deployment secret and the database could rebuild old salts and test guesses; somebody holding only the database couldn't. It's site-scoped, so it can't follow anyone between sites.
 

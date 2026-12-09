@@ -18,7 +18,7 @@ faq:
   - q: "Does Feasible process personal data?"
     a: "Briefly. The visitor's IP address is used in memory for a rough location and the day's visitor hash, then discarded before anything is written. The stored hash is pseudonymous, not anonymous."
   - q: "Where is the data stored?"
-    a: "On a server in Montreal, Canada, with backups in the US. The company is in Oregon, and there's no EU region. For EU-only storage, run Feasible yourself on a server in the EU."
+    a: "On a server in Montreal, Canada, with backups in the US. The company is in Oregon. For EU-only storage, run Feasible yourself on a server in the EU."
 ---
 
 Often, yes. You can run analytics without asking for consent when the tool
@@ -201,7 +201,7 @@ promises breach notice within 72 hours. The [privacy policy](/privacy/) covers
 the rest. Data is kept while your account is open and deleted 90 days after a
 subscription stops paying.
 
-There's no EU region. If your data has to stay in the EU, [run Feasible
+If your data has to stay in the EU, [run Feasible
 yourself](/open-source-web-analytics/) on a server there. It's the same code.
 
 ## What's left for you if you skip the banner

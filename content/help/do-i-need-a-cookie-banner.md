@@ -3,7 +3,7 @@ title: "Do I need a cookie banner?"
 description: "Most sites won't need one for Feasible. We set no cookies and store no identifier on the visitor's device."
 category: "privacy-and-the-law"
 weight: 10
-updated: 2026-09-03
+updated: 2026-12-09
 ---
 
 Most sites won't need a consent banner for Feasible.
@@ -14,7 +14,7 @@ The consent rules - Article 5(3) of the ePrivacy Directive in the EU, PECR in th
 
 Two qualifications, because this is the part vendors skip.
 
-The script does write one short-lived key to `localStorage`: a retry queue holding the event that's currently in flight, deleted the moment our server acknowledges it. It's not an identifier, it doesn't survive being sent, and nothing reads it back. There's a second key only if you've explicitly told that browser to [ignore you](/help/how-do-i-exclude-my-own-visits/).
+The script does write one key to `localStorage`: a retry queue, `feasible_outbox`, holding each event while it's sent. When our server acknowledges the event, it comes out of the queue and the key stays behind as an empty list. The script reads the queue on the next page view to retry anything that didn't get through. It's not an identifier, and nothing in it outlasts the send. There's a second key only if you've explicitly told that browser to [ignore you](/help/how-do-i-exclude-my-own-visits/).
 
 The EDPB's Guidelines 2/2023, adopted in October 2024, read the technical scope of Article 5(3) more broadly than the usual "no cookies, no banner" slogan, so it's worth knowing that key exists rather than finding out later.
 
@@ -22,4 +22,4 @@ The UK now has a real statutory exemption for first-party analytics - PECR Sched
 
 Either way, your privacy policy should still say what you measure. Banner and disclosure are separate obligations, and [here's a paragraph for the second one](/help/what-should-my-privacy-policy-say/).
 
-**None of this is legal advice.** We're an analytics company, not your lawyer. If you're in a strict jurisdiction, in a regulated sector, or running other trackers alongside us - ads, session recording, a chat widget - check with somebody who is. And if you still keep a banner, [our consent gate](/docs/script-options/) will hold events until you say go.
+**None of this is legal advice.** We're an analytics company, not your lawyer. If you're in a strict jurisdiction, in a regulated sector, or running other trackers alongside us - ads, session recording, a chat widget - check with somebody who is. And if you still keep a banner, [our consent gate](/docs/script-options/#consent-and-do-not-track) sends nothing for a visitor who hasn't said yes.

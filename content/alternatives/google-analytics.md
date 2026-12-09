@@ -92,7 +92,7 @@ bill** - read it before comparing two prices.
 | [Umami Cloud Pro](https://umami.is/pricing) | $240 | $240 | events, incl. each property | 20 | 10 | none | MIT | 2 years |
 | [Matomo Cloud](https://matomo.org/pricing/) | $420 | $2,040 | **hits** | 30 | 30 | configurable | GPL-3.0 | raw data 24 months, reports forever |
 | [GoatCounter](https://www.goatcounter.com/) | $0 | n/a | pageviews | - | - | none | EUPL-1.2 | - |
-| [Cloudflare](https://www.cloudflare.com/web-analytics/) | $0 | $0 | pageviews | - | - | none | closed | not published |
+| [Cloudflare](https://www.cloudflare.com/web-analytics/) | $0 | $0 | pageviews | - | - | none | closed | 6 months ([FAQ](https://developers.cloudflare.com/web-analytics/faq/), Dec 9, 2026) |
 | [Google Analytics 4](https://support.google.com/analytics/answer/11202874) | $0 | $0 | events | unlimited | unlimited | yes | closed | 2 or 14 months |
 
 Matomo's unit is worth repeating: a hit "can be either a tracked page view, an

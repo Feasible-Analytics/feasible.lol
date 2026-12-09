@@ -3,7 +3,7 @@ title: "What should my privacy policy say?"
 description: "A paragraph you can paste into your privacy policy, plus what each line of it rests on and when you'd need to change it."
 category: "privacy-and-the-law"
 weight: 15
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 Here's a paragraph you can paste in and adapt.
@@ -12,7 +12,7 @@ Here's a paragraph you can paste in and adapt.
 Analytics
 
 We use Feasible to count visits to this site and see which pages get read.
-Feasible sets no cookies and stores nothing on your device. It doesn't record
+Feasible sets no cookies and stores no identifier on your device. It doesn't record
 IP addresses, and it never follows you to other websites. Visitors are counted
 using an identifier that's rebuilt from scratch every day, so Feasible doesn't
 recognise the same person tomorrow.
@@ -32,7 +32,7 @@ across sites.
 
 Worth knowing what you're signing your name to, so here's the basis for each claim.
 
-**"Sets no cookies and stores nothing on your device."** True of the analytics identifier. The script does write one short-lived key to `localStorage` - a retry queue holding the event currently in flight, deleted as soon as our server acknowledges it. It isn't an identifier and nothing reads it back. There's a second key only if you've told that browser to [ignore you](/help/how-do-i-exclude-my-own-visits/). If you want to be exhaustive, say so; most policies don't itemise a send buffer.
+**"Sets no cookies and stores no identifier on your device."** The script does write one key to `localStorage`, `feasible_outbox`: a retry queue that holds each event while it's sent and keeps an empty list once it's delivered. It isn't an identifier, and the script only reads it to retry a send that failed. There's a second key only if you've told that browser to [ignore you](/help/how-do-i-exclude-my-own-visits/). If you want to be exhaustive, say so; most policies don't itemise a send buffer.
 
 **"Doesn't record IP addresses."** The address is used in memory to work out a rough location and to build the daily hash, then discarded. It never reaches disk. [The detail](/help/do-you-store-ip-addresses/).
 

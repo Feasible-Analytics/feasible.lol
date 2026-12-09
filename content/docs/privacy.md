@@ -24,7 +24,7 @@ visitor = SipHash-2-4(
 )
 ```
 
-There's no cookie, nothing in local storage, and nothing written into the page. The number is derived
+The number never touches the browser: no cookie, no local storage, nothing written into the page. It's derived
 fresh on our side from what every HTTP request already carries.
 
 Three consequences are worth stating outright:
@@ -72,8 +72,10 @@ That's about 210 bytes an event.
 - **The IP address.** It's used for geolocation and for the visitor number, then discarded in the
   ingestion tier before anything is written or forwarded. The type that crosses that boundary has
   nowhere to put one.
-- **The raw user agent string.** It's parsed into a browser, an operating system and a device type,
-  and the string itself is dropped.
+- **The raw user agent string, with each event.** It's parsed into a browser, an operating system and a
+  device type, and the string itself isn't stored with the event. The site's health panel keeps the
+  full user agent of the latest request only, one row per site that the next request overwrites, so
+  you can see what's reaching us.
 - **Click identifiers.** We record that `gclid` or `msclkid` was *present* - which is how a paid
   click is told from an organic one when somebody forgot their campaign tags - and never its value,
   because a click id identifies one click by one person.
