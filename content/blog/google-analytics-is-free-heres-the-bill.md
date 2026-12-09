@@ -13,7 +13,7 @@ The bill arrives somewhere other than the invoice. Here are the line items we ca
 
 ## The consent banner
 
-GA4 sets cookies. Cookies are storage on the visitor's device, which puts the tag squarely inside Article 5(3) of the ePrivacy Directive, and in the EU and UK that means a consent request before the tag runs.
+GA4 sets cookies. Cookies are storage on the visitor's device, which puts the tag squarely inside Article 5(3) of the ePrivacy Directive, and in the EU and UK that means a consent request before the tag runs. [Running analytics without consent](/gdpr-compliant-analytics/) takes a tool that clears that rule and GDPR's separate one.
 
 Every visitor who declines is a visitor missing from your numbers.
 

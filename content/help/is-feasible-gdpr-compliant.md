@@ -8,7 +8,7 @@ updated: 2026-11-15
 
 Nobody can sell you compliance, and we won't pretend to.
 
-Compliance is a property of your whole site - your forms, your ads, your chat widget, your CRM, your lawful basis - not of one script on it. What we can tell you is what Feasible does, so you or your lawyer can decide.
+Compliance is a property of your whole site - your forms, your ads, your chat widget, your CRM, your lawful basis - not of one script on it. What we can tell you is what Feasible does, and [what GDPR and the cookie rules each ask](/gdpr-compliant-analytics/), so you or your lawyer can decide.
 
 Feasible is GDPR-**friendly** by construction:
 

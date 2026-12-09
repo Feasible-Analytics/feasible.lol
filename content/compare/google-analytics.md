@@ -81,7 +81,9 @@ joins one day's visitors to the next.
 **Most sites won't need a consent banner for Feasible.** That's a design
 consequence, not a legal opinion, and the rules vary by country - the details
 and the caveats are on
-[do I need a cookie banner](/help/do-i-need-a-cookie-banner/). We're not going
+[do I need a cookie banner](/help/do-i-need-a-cookie-banner/), and
+[what GDPR asks on top of the cookie rule](/gdpr-compliant-analytics/) has its
+own page. We're not going
 to tell you you're compliant. Ask your own lawyer if you're somewhere strict.
 
 ## Your history, on a 14-month clock
