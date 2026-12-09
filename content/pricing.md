@@ -79,7 +79,7 @@ million pageviews a month.
 | **Feasible** | **$99** | Unlimited / unlimited | - |
 | Umami Cloud - Pro | $240 | 20 / 10 | [umami.is](https://umami.is/pricing) |
 | Pirsch - Standard | $540 | 50 / unlimited | [pirsch.io](https://pirsch.io/pricing) |
-| Fathom | $600 | 75 / not published | [usefathom.com](https://usefathom.com/pricing) |
+| Fathom | $600 | 75 / unlimited | [usefathom.com](https://usefathom.com/pricing) |
 | Simple Analytics | $600 | 10 / 1 (+$200 a year each) | [simpleanalytics.com](https://www.simpleanalytics.com/pricing) |
 | Plausible - Business | $1,390 | 10 / 10 | [plausible.io](https://plausible.io/#pricing) |
 | Matomo Cloud | $2,040 | 30 / 30 | [matomo.org](https://matomo.org/pricing/) |

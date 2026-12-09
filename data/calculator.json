@@ -7,7 +7,7 @@
     "sites and team: null means unlimited. team counts people besides the account owner, which is how Plausible's Starter plan reads (one site, no team members). \"unpublished\" means the vendor doesn't say.",
     "funnels and revenue: true, false, or {fits, note} where the answer needs a sentence."
   ],
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "featuresChecked": "2026-11-23",
   "maxPageviews": 10000000,
   "vendors": [
@@ -92,7 +92,7 @@
             "usd": 100,
             "max": 15
           },
-          "team": "unpublished",
+          "team": null,
           "funnels": { "fits": false, "short": "No", "note": "No funnels on any plan" },
           "revenue": true
         }
