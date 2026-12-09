@@ -56,7 +56,9 @@ trusting a badge.
 | Simple Analytics, Google Analytics 4, Cloudflare, Vercel, Netlify | Closed | No | - |
 
 Plausible's core is open source. Its `extra/` directory uses different terms and
-doesn't ship in Community Edition. Umami's MIT license is more permissive than
+doesn't ship in Community Edition. In their cloud, those features start on the
+Business plan, and [Plausible's pricing, tier by tier](/compare/plausible/) shows
+what that costs. Umami's MIT license is more permissive than
 our AGPL. Pick Feasible if you want the hosted and self-hosted builds to match.
 What each of them costs when someone else hosts it is in
 [our roundup of the best web analytics tools](/web-analytics-tools/).

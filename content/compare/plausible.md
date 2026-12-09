@@ -1,202 +1,234 @@
 ---
-title: "Feasible vs Plausible"
-seotitle: "Feasible vs Plausible: the two price lists"
-description: "A million pageviews, unlimited sites and unlimited users for $99 a year, lined up against Plausible's published pricing, tier by tier."
-lede: "Two published price lists, side by side."
+title: "Plausible pricing vs Feasible"
+seotitle: "Plausible Analytics pricing vs Feasible: every tier compared"
+description: "Plausible Analytics pricing at every traffic level, on Starter, Growth and Business, with what each tier leaves out. Next to Feasible's $99 a year."
+lede: "Plausible's whole price list, read December 9, 2026, next to the one price we charge."
 versus: "Plausible"
-checked: 2026-09-03
-lastmod: 2026-11-20
+checked: 2026-12-09
+lastmod: 2026-12-09
 weight: 20
 verdict: |
-  If you run more than one site, have more than one person looking at it, or
-  want funnels, custom properties, the API and raw export without moving up a
-  tier, the arithmetic goes Feasible's way - hard.
+  If you run one site on your own, under 10,000 pageviews a month, and goals
+  are all you need, Plausible Starter at $90 a year is the cheaper choice and a
+  good one. Add a second site, a teammate, a funnel or the API and you move
+  right across their table. Grow, and you move down it. Feasible is $99 a year
+  for all of it, up to a million pageviews.
 faq:
   - q: "How much does Plausible cost at a million pageviews a month?"
     a: >-
-      $690 a year on Starter, $1,040 on Growth and $1,390 on Business, from
-      their published pricing on November 20, 2026. Business is the first plan
-      with custom properties, funnels and the Stats API. Feasible is $99 with
-      all three included.
-  - q: "Is Feasible more permissively licensed than Plausible?"
+      $690 a year on Starter, $1,040 on Growth and $1,390 on Business, or $69,
+      $104 and $139 a month, on their published pricing read December 9, 2026.
+      Business is the first plan with custom properties, funnels and the Stats
+      API. Feasible is $99 a year with all three.
+  - q: "Is Plausible Analytics free?"
     a: >-
-      No. Both are AGPL-3.0-or-later - the same license. The difference is
-      narrower: Plausible's repository has an `extra/` directory whose own
-      COPYING.txt grants no rights to use or distribute the code in it, and the
-      Community Edition build excludes it. Feasible has no such directory.
-  - q: "Does Plausible's Community Edition have the API?"
+      The hosted service isn't. It has a 30-day free trial, then starts at $9 a
+      month for one site at 10,000 pageviews. Plausible Community Edition is
+      free to run on your own server, without funnels, user journeys, ecommerce
+      revenue goals, SSO or the Sites API.
+  - q: "Can you self-host Plausible Analytics?"
     a: >-
-      It has the Stats API. The Sites API is the one that isn't in Community
-      Edition, along with marketing funnels, user journeys, ecommerce revenue
-      goals and SSO. Community Edition also isn't capped on sites or team
-      members - those caps are a Plausible Cloud pricing thing.
-  - q: "Can I export raw events from Plausible?"
+      Yes. Plausible Community Edition is AGPL-licensed and runs as three
+      containers: Plausible, ClickHouse and PostgreSQL. Its README recommends at
+      least 2 GB of RAM, and new releases come out twice a year.
+  - q: "What's the difference between Plausible and Feasible?"
     a: >-
-      Scheduled raw event data export is listed as an Enterprise feature, so
-      there's no published self-serve price for it. Feasible exports raw events
-      as a ZIP from site settings, on the only plan there is.
+      Both are cookieless, open-source website analytics under the same
+      license, and both bill on pageviews plus custom events. The difference is
+      the price list. Plausible sells three plans capped by sites, team members
+      and features, and Feasible sells one plan with all of them for $99 a year.
+  - q: "Can I move my Plausible history to Feasible?"
+    a: >-
+      Yes. Export the site from Plausible as a ZIP of CSV files and upload it on
+      Feasible's Imports screen as it is, with nothing to unzip or rename.
+      Visitors, sources, pages, custom events and custom properties all come
+      across.
 ---
 
-Plausible got the privacy model right before most people accepted there was a
-model to get right. No cookies, no cross-site identity, a small script, numbers
-a human can read. We're building in the space they helped define, and it would
-be strange to pretend otherwise.
+Plausible Analytics costs $9 a month, or $90 a year, for one site at 10,000
+pageviews. At a million pageviews a month it's $690 a year on Starter, $1,040 on
+Growth and $1,390 on Business, and Business is the first plan with funnels,
+custom properties and the Stats API. Those are
+[their published prices](https://plausible.io/#pricing), read December 9, 2026.
 
-So let's do the part that's checkable: two price lists, next to each
-other.
+Feasible is $99 a year, or $9.99 a month, for up to a million pageviews, with
+every site, every teammate and every feature on one plan.
 
-## Price
+Plausible got the privacy model right before most people believed there was a
+model to get right. No cookies, no cross-site profiles, numbers a person can
+read. We work in the space they helped define. This page is about the part you
+can check, which is the bill.
 
-Plausible's ladder is on [their pricing page](https://plausible.io/#pricing),
-read November 20, 2026. Annual is ten times monthly - two months free, their
-words. Feasible is $99 a year, or $9.99 a month, up to a million pageviews.
+## Plausible's price at every traffic level
 
-| Pageviews / month | Plausible Starter | Plausible Growth | Plausible Business | Feasible |
+Plausible sells eight traffic steps, with three plans at each one. Here's every
+step on yearly billing, next to ours.
+
+| Pageviews a month | Plausible Starter | Plausible Growth | Plausible Business | Feasible |
 |---|---:|---:|---:|---:|
 | 10,000 | $90 | $140 | $190 | **$99** |
 | 100,000 | $190 | $290 | $390 | **$99** |
-| 1,000,000 | $690 | $1,040 | **$1,390** | **$99** |
+| 200,000 | $290 | $440 | $590 | **$99** |
+| 500,000 | $490 | $740 | $990 | **$99** |
+| 1,000,000 | $690 | $1,040 | $1,390 | **$99** |
+| 2,000,000 | $890 | $1,340 | $1,790 | Talk to us |
 | 5,000,000 | $1,290 | $1,940 | $2,590 | Talk to us |
 | 10,000,000 | $1,690 | $2,540 | $3,390 | Talk to us |
 
-All figures are annual USD, list price, before tax.
+Yearly USD, list price, before tax, from
+[plausible.io/#pricing](https://plausible.io/#pricing) on December 9, 2026.
+Yearly is ten times the monthly price, which Plausible calls two months free, so
+divide by ten for the monthly figure: Business at a million is $139 a month.
+Past ten million pageviews it's a custom quote. Nonprofits, schools and
+open-source projects get
+[15% off Business](https://plausible.io/docs/subscription-plans#which-plan-should-i-choose)
+on yearly billing.
 
-The gap opens at scale and at inclusions. At a million pageviews a month,
-Plausible Business is $1,390 a year. Feasible is $99. That's fourteen times, and
-it's the whole reason this company exists.
+One cell goes Plausible's way. Starter at 10,000 pageviews is $90 a year to our
+$99, for one site and one person. From 100,000 to a million, every Plausible
+price is higher than ours, and at a million the plan with funnels costs fourteen
+times as much.
 
-## What Starter includes
+## What each Plausible plan includes
 
-Comparing headline prices only works if the plans contain the same things. They
-don't.
+The traffic step sets the price. The plan decides what you get for it, and the
+parts people pay analytics money for sit near the top. This is from Plausible's
+[pricing cards](https://plausible.io/#pricing) and
+[plans page](https://plausible.io/docs/subscription-plans), read the same day.
 
-Plan sizes and features below were read from Plausible's pricing cards on November 20, 2026.
-Every plan has [no retention limit while subscribed](https://plausible.io/#pricing).
+- **Starter** is one site for one person. Goals and custom events, email and
+  Slack reports, Google Analytics import, saved segments, annotations, and an
+  AI assistant connection at 300 requests an hour.
+- **Growth** adds up to 3 sites and 3 team members, shared links, embedded
+  dashboards, and segments and annotations the whole team can see.
+- **Business** adds up to 10 sites and 10 team members, custom properties,
+  funnels and user journeys, ecommerce revenue attribution, the Stats API, the
+  Data Studio connector, a consolidated view of several sites, and 600 API and
+  AI requests an hour.
+- **Enterprise** is priced by quote. It's the only way to get more than 10
+  sites or team members, single sign-on, the Sites API, a managed proxy, or
+  scheduled raw event exports. Plausible says those can't be bought as add-ons.
 
-- **Starter** - one site. No team members.
-- **Growth** - up to 3 sites, up to 3 team members.
-- **Business** - up to 10 sites, up to 10 team members, and the first plan with **custom properties, funnels and user
-  journeys, ecommerce revenue attribution and the Stats API** (600 requests an
-  hour).
-- **Enterprise** - custom pricing. More sites, more seats, SSO, the Sites API,
-  and scheduled raw event data exports.
+Two details matter if you work with clients. Plausible's team limit counts site
+guests and pending invitations as well as full members. And API calls and AI
+assistant calls share one hourly allowance across the whole team.
 
-Feasible has one plan. Unlimited sites, unlimited team members, five roles plus
-per-site guests, funnels, custom properties, revenue goals, the full API at
-10,000 requests an hour, webhooks, an MCP server, and unlimited data retention.
-$99 a year.
+Feasible has [one plan](/pricing/). Unlimited sites, unlimited team members,
+five roles plus guests on a single site, custom properties, funnels, revenue
+goals, the stats and sites API at 10,000 requests an hour per key, webhooks, an
+MCP server for your AI assistant, raw export and unlimited data retention. $99 a
+year.
 
-## Raw export
+So if you need funnels or custom properties, the Business column is your
+Plausible price, whatever your traffic.
 
-This is the difference that surprises people most. On Plausible, **scheduled raw
-event data export is an Enterprise feature** - it's listed on the Enterprise
-card and nowhere else. There's no published self-serve price at which you can
-get your own raw events out.
+## Three sites, two people and a funnel
 
-On Feasible, export is a button in site settings on the only plan we have. You
-get one ZIP: ten roll-up CSVs plus the raw events. It works during a trial, and
-it keeps working if your payment fails, because locking someone out of their own
-data isn't a retention strategy.
+Take a small business with three sites, two people who look at them, a signup
+funnel, and 300,000 pageviews a month across the three.
 
-## What counts
+On Plausible, Growth covers the sites and the people but not the funnel, so
+it's Business. Plausible adds up traffic across every site in a team, and
+300,000 lands in the 500,000 step. That's $990 a year, or $99 a month.
 
-The same two things. Plausible's limit counts pageviews plus custom events, and
-so does ours - including the outbound clicks, downloads and form submissions our
-script fires on its own. Same arithmetic on both sides.
+On Feasible it's $99 a year.
 
-Neither of us bills for the properties attached to an event (Umami does), or
-for site searches and content tracking (Matomo's hits do). Credit where it's due.
+Same number, different unit. The [pricing calculator](/pricing/calculator/)
+runs this for your own sites, traffic and team, against every vendor we've
+priced.
 
-So there's no unit trick to point at here. A site at 900,000 pageviews a month
-firing `Signup`, `Purchase` and `Download` on 150,000 visits is 1,050,000
-against either limit. What differs is what happens next: $690 to $1,390 a year
-there depending on plan, $99 here, and
-[our version of going over](/help/what-happens-if-i-go-over-a-million-pageviews/)
-is an email rather than a tier.
+## Both count the same thing
+
+The billing unit is the same on both sides: pageviews plus custom events, added
+up across all your sites. Plausible's custom events include outbound link
+clicks, file downloads, form submissions and 404 tracking
+([their usage rules](https://plausible.io/docs/subscription-plans#how-usage-is-calculated)).
+Ours include the outbound clicks, downloads and form submissions our script
+fires by itself. Neither of us charges for the properties you attach to an
+event.
+
+Going over is handled decently on both sides too. On Plausible, one month over
+your limit costs nothing and your stats keep counting. After
+[two months in a row](https://plausible.io/docs/subscription-plans#traffic-spikes-and-overages)
+they ask you to move up a step. If you haven't within a week, the dashboard
+locks until you upgrade or a billing cycle starts with your traffic back under
+the limit. Collection carries on underneath.
+
+Ours starts the same way. Two months over a million and we email you, and any
+reply at all stops the clock. Only 14 days of silence locks the dashboard.
+There's no bigger tier to move you to, so the answer is a conversation with a
+person. [What happens past a million](/help/what-happens-if-i-go-over-a-million-pageviews/)
+has the details.
+
+## Getting every raw event out
+
+Plausible exports your reports as a ZIP of CSV files, and Business adds the
+Stats API. Event-level data is a separate arrangement:
+[scheduled raw event exports](https://plausible.io/docs/data-access#scheduled-raw-event-data-exports)
+are part of Enterprise, set up with their team and delivered daily to your own
+storage. There's no self-serve price for them.
+
+On Feasible, export is a button in site settings. You get one ZIP with ten
+roll-up CSVs and every raw event, one row each. It's in the only plan we sell,
+and it still works on a locked account, because the data is yours.
 
 ## Side by side
 
 | | Feasible | Plausible |
 |---|---|---|
-| Entry price | $9.99/mo · $99/yr | $9/mo · $90/yr (Starter, 10k) |
-| At 1M pageviews/mo | $99/yr | $690–$1,390/yr depending on plan |
-| Sites | Unlimited | 1 / 3 / 10 by plan |
-| Team members | Unlimited | 0 / 3 / 10 by plan |
-| Retention | Unlimited while subscribed | No limit while subscribed |
-| Billing unit | Pageviews + custom events | Pageviews + custom events |
-| Funnels | Yes | Business plan |
-| Custom properties | Yes | Business plan |
-| Stats API | Yes, 10,000 req/hr | Business plan, 600 req/hr |
-| Raw event export | Yes, in the plan | Enterprise |
-| Webhooks | Yes | No |
-| MCP server | Built in | Community-built; Stats API key required |
-| Dropped-event log with reasons | Yes | No |
-| Data location | Montreal, Canada | Germany |
-| Looker Studio connector | Community-deployed | Yes, official |
+| At 10k pageviews a month | $99 a year | $90 to $190 a year |
+| At 1M pageviews a month | $99 a year | $690 to $1,390 a year |
+| Sites | Unlimited | 1, 3 or 10 by plan |
+| Team members | Unlimited | 0, 3 or 10 by plan |
+| Custom properties | Included | Business |
+| Funnels | Included | Business |
+| Revenue attribution | Included | Business |
+| Stats API | 10,000 an hour | Business, 600 an hour |
+| Sites API | Included | Enterprise |
+| AI assistants (MCP) | Included | Every plan |
+| Raw event export | Included | Enterprise |
+| Billing unit | Pageviews + events | Pageviews + events |
+| Data retention | Unlimited | No limit while subscribed |
+| Where the data lives | Montreal, Canada | Germany and Finland |
+| Free trial | 30 days, no card | 30 days, no card |
 | License | AGPL-3.0-or-later | AGPL-3.0-or-later |
-| Trial | 30 days, no card | 30 days, no card |
 
-Retention and MCP support rechecked November 11, 2026. [Plausible's pricing page](https://plausible.io/#pricing)
-lists no retention limit. Its [data-access documentation](https://plausible.io/docs/data-access#mcp-server)
-links to a community MCP server built by Sentry. It isn't an official Plausible integration.
-
-## Open source
-
-Both products are under the same license: **AGPL-3.0-or-later**. Anyone telling
-you one of us is more permissively licensed than the other is wrong, and you can
-check it by opening two LICENSE files.
-
-The difference is narrower than a license name and easier to verify. Plausible's
-repository contains an `extra/` directory with its own
-[COPYING.txt](https://github.com/plausible/analytics/blob/master/extra/COPYING.txt),
-which says the code there is "provided for informational purposes only, and no
-rights to use, distribute or otherwise exploit this software are granted to
-you." That directory holds funnels, SSO, the consolidated view and the Sites
-API, and the build excludes it from Community Edition.
-
-That's a completely normal open-core arrangement. Matomo and PostHog do the same
-thing. Feasible just doesn't have one - there's no `extra/`, no `ee/`, no
-license-key check, no folder you're not allowed to compile. The thing we host is
-the thing you can run.
-
-Two more differences that follow from that, both from
-[Plausible's own self-hosting docs](https://plausible.io/docs/self-hosting):
-Community Edition is "a long term release published twice per year so latest
-features and improvements won't be immediately available," and marketing
-funnels, user journeys, ecommerce revenue goals, SSO and the Sites API aren't in
-it.
-
-Two corrections while we're here, because they get repeated wrongly: **the Stats
-API is in Community Edition** (it's the Sites API that isn't), and **Community
-Edition isn't capped on sites or team members** - those caps are a Cloud pricing
-thing.
+Plausible's [MCP connection](https://plausible.io/mcp-server) allows 300
+requests an hour on Starter and Growth and 600 on Business, shared with the
+API, and funnels aren't available through it. Ours shares the API's 10,000 an
+hour per key and reads funnels too. Plausible's data location is from their
+[self-hosting page](https://plausible.io/self-hosted-web-analytics). We read
+both on December 9, 2026.
 
 ## Running it yourself
 
-Plausible Community Edition is three containers: the app, ClickHouse and
-PostgreSQL. Their README recommends at least 2 GB of RAM. ClickHouse's own
-[operations docs](https://clickhouse.com/docs/operations/tips) recommend "32 GB
-or more" and warn that under 16 GB "you may experience various memory
-exceptions." Both things can be true - it runs on 2 GB, and the column store
-underneath it was built for machines an order of magnitude larger.
+Both are open source under the same license, AGPL-3.0-or-later. Neither is
+more permissive than the other.
 
-Feasible is one Go binary and one SQLite file. No Docker required, no Postgres, no
-ClickHouse, no queue. We haven't measured a minimum machine, so we don't publish
-one; [the self-hosting docs](/docs/self-hosting/#how-big-a-server) have what we have measured.
+Plausible Community Edition is free to run on your own server. It's three
+containers, Plausible, ClickHouse and PostgreSQL, and
+[its README](https://github.com/plausible/community-edition) recommends at least
+2 GB of RAM. Plausible
+[releases it twice a year](https://plausible.io/self-hosted-web-analytics), and
+it leaves out marketing funnels, user journeys, ecommerce revenue goals, SSO and
+the Sites API. The code for those sits in an `extra/` directory whose
+[own notice](https://github.com/plausible/analytics/blob/master/extra/COPYING.txt)
+grants no rights to use it. That's a normal open-core setup, and Plausible is
+open about it.
 
-We're not claiming SQLite stores data more efficiently than ClickHouse. The
-claim is operational: there's one process and one file, and nothing to tune.
+Feasible is one Go binary and one SQLite file, and the copy you run is the copy
+we host. There's no held-back directory, no license key and no gated feature.
+[Open-source web analytics](/open-source-web-analytics/) lines up the licenses
+across the category.
 
-## Which one to pick
+## Bringing your Plausible history
 
-Most people who go looking aren't unhappy with the product. They've run into the
-Starter plan being one site and no teammates, or they've priced Business at a
-million pageviews and gone quiet. Both of those are further up this page.
+If you switch, you don't start from zero. Plausible exports a site's history as
+a ZIP of CSV files, and Feasible
+[imports that ZIP as it is](/docs/import-export/#a-plausible-export): visitors,
+sources, pages, locations, devices, custom events and custom properties. Each
+custom event becomes a goal with its history attached.
 
-If what you need is several sites, several people, funnels and the API without
-a tier change, all for $99, that's what we built.
-
-Want the wider list rather than the head-to-head? [Plausible alternatives, compared](/alternatives/plausible/) covers seven of them.
-
-Next: [the whole price ladder](/compare/pricing/) across every vendor, or
-[what's in Feasible](/features/).
+Weighing more than two tools? [Plausible alternatives, compared](/alternatives/plausible/)
+prices seven of them the same way, and [the price table](/compare/pricing/) has
+every vendor at every volume.

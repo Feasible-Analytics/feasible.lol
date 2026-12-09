@@ -75,7 +75,7 @@ Annual list price, annual billing, at 1,000,000 pageviews a month. Checked Novem
 
 Two things about that table that matter more than the ordering.
 
-**The plans aren't the same plan.** Plausible's $690 Starter is one site and no teammates, and custom properties, funnels and the Stats API all start on Business at $1,390. Comparing our price to Starter's would be the same trick we're complaining about, so we've listed all three.
+**The plans aren't the same plan.** Plausible's $690 Starter is one site and no teammates, and custom properties, funnels and the Stats API all start on Business at $1,390. Comparing our price to Starter's would be the same trick we're complaining about, so we've listed all three. [Plausible's price at every traffic level](/compare/plausible/) has its own page.
 
 **The units aren't the same unit.** Matomo bills in *hits* - [their own definition](https://matomo.org/faq/general/what-is-a-hit/) counts "a tracked page view, an event tracking, a download, an outlink, an onsite search or a content tracking request." Turn on download and outbound-link tracking and a million pageviews can be two or three million hits, which is a different row on that price list. Umami counts each stored event *property* as a unit of its own. (An earlier version of this post said Simple Analytics does too; their docs describe a datapoint as a pageview or an event, so it doesn't. Corrected November 20, 2026.) We wrote a [separate post about billing units](/blog/why-we-dont-charge-per-site/), because it's the part of the bill nobody puts on the comparison page.
 

@@ -30,7 +30,7 @@ Published list prices, annual billing, checked November 20, 2026.
 
 Some of those are generous, and worth saying so. Pirsch gives you fifty sites and unlimited teammates on the cheap plan. Fathom sells extra sites in packs of fifty for $100 a year, which is a fair price for a real thing. Umami's twenty sites for $240 is good value by any reading.
 
-But look at the first three rows as a ladder rather than three products. One site. Three sites. Ten sites. The site count is the thing that moves you up it, and at Simple Analytics the same is true of people - one user is included and each additional seat is $200 a year on annual billing.
+But look at the first three rows, [Plausible's three plans](/compare/plausible/), as a ladder rather than three products. One site. Three sites. Ten sites. The site count is the thing that moves you up it, and at Simple Analytics the same is true of people - one user is included and each additional seat is $200 a year on annual billing.
 
 Here's our objection, and it's structural, not personal. **A per-site price puts a toll booth at the exact moment a customer is about to make you more useful to them.** The second site is when a tool stops being a thing you check and starts being the thing you check. The fifth colleague you add is the one who makes it hard to leave. Metering both is metering the habit you spent all that money acquiring.
 
