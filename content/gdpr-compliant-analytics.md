@@ -5,7 +5,6 @@ description: "Analytics without consent comes down to two tests: what the script
 lede: "Two laws decide it. Here's what each one asks, and what one Feasible pageview leaves behind, from the code and a test in three browsers."
 kicker: "GDPR"
 weight: 30
-updated: 2026-12-09
 checked: 2026-12-09
 faq:
   - q: "Is cookie consent required for analytics?"
