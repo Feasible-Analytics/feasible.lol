@@ -90,7 +90,7 @@ Clean, opinionated, and long-established. Good exports and a genuinely simple da
 
 The deepest tool in the category and the oldest, shipping since 2007. Segments, custom dimensions, heatmaps, A/B testing, roll-up reporting, ecommerce, and a real on-premise install where the core is free under GPL-3.0.
 
-**The cost:** $2,040 a year at a million **hits** on Cloud. A hit is a pageview, event, download, outbound click or site search, so a site with download tracking often needs a tier above its pageview count. Premium plugins are sold separately.
+**The cost:** $2,040 a year at a million **hits** on Cloud. A hit is a pageview, event, download, outbound click or site search, so a site with download tracking often needs a tier above its pageview count. Premium plugins are sold separately. If Matomo is the tool you're leaving, [Matomo alternatives](/alternatives/matomo/) has its full price ladder.
 
 ### GoatCounter
 

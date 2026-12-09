@@ -183,7 +183,7 @@ a year at 100,000 hits and $2,040 at a million, for 30 sites and 30 people. Raw
 data is kept 24 months and reports forever.
 
 The core is GPL-3.0 and free to run on your own server. There, the premium
-features are paid plugin bundles.
+features are [paid plugin bundles](/alternatives/matomo/#how-much-matomo-costs).
 
 **Best for:** organizations that need depth or an on-premise install, and have
 someone to run it. See [Feasible vs Matomo](/compare/matomo/).
