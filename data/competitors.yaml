@@ -60,6 +60,14 @@ hero:
 # Pirsch and Matomo Cloud each price a year at ten times their monthly price,
 # and we price $99 a year against $9.99 a month. Umami Cloud bills monthly
 # only. Read December 9, 2026.
+#
+# `between` holds steps a vendor sells between those five volumes, in the same
+# units, for the pages that quote a vendor's whole ladder (/compare/plausible/
+# lists every Plausible step). The calculator still treats those gaps as
+# unchecked; see data/calculator.json.
+#
+# `checked` on an entry is the day that entry was last read from `source`, when
+# it's newer than the file-wide date above.
 # ------------------------------------------------------------------
 volumes: ["10k", "100k", "1M", "5M", "10M"]
 
@@ -76,35 +84,41 @@ plans:
   - vendor: "Plausible"
     plan: "Starter"
     tiers: ["$90", "$190", "$690", "$1,290", "$1,690"]
+    between: { "200k": "$290", "500k": "$490", "2M": "$890" }
     unit: "pageviews + custom events"
     sites: "1"
     seats: "Owner only"
     retention: "No limit while subscribed"
-    retention_checked: 2026-11-11
+    retention_checked: 2026-12-09
     note: "No custom properties, no funnels, no Stats API."
     source: "https://plausible.io/#pricing"
+    checked: 2026-12-09
 
   - vendor: "Plausible"
     plan: "Growth"
     tiers: ["$140", "$290", "$1,040", "$1,940", "$2,540"]
+    between: { "200k": "$440", "500k": "$740", "2M": "$1,340" }
     unit: "pageviews + custom events"
     sites: "3"
     seats: "3"
     retention: "No limit while subscribed"
-    retention_checked: 2026-11-11
+    retention_checked: 2026-12-09
     note: "Still no custom properties, funnels or Stats API."
     source: "https://plausible.io/#pricing"
+    checked: 2026-12-09
 
   - vendor: "Plausible"
     plan: "Business"
     tiers: ["$190", "$390", "$1,390", "$2,590", "$3,390"]
+    between: { "200k": "$590", "500k": "$990", "2M": "$1,790" }
     unit: "pageviews + custom events"
     sites: "10"
     seats: "10"
     retention: "No limit while subscribed"
-    retention_checked: 2026-11-11
+    retention_checked: 2026-12-09
     note: "The first plan with custom properties, funnels and the Stats API."
     source: "https://plausible.io/#pricing"
+    checked: 2026-12-09
 
   - vendor: "Fathom"
     plan: ""
