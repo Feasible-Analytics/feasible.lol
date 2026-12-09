@@ -19,7 +19,7 @@ What that buys you:
 
 Two related numbers can get mixed up:
 
-**Visit duration** is the whole sitting, and it's one of the six tiles on the dashboard.
+**Visit duration** is the whole sitting, and it's one of the six tiles on the dashboard. It runs from the first pageview to the last thing the page sent us, so time spent in another tab in between is part of it. When we [timed the same visits both ways](/blog/what-is-average-engagement-time/), visits to two of our sites lasted more than twice as long as their pages had focus.
 
 **Time on page** is per page, and it lives in the query engine and the API rather than on a tile. Pull it through the API or the MCP server when you want a per-page read.
 
