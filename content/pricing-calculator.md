@@ -65,9 +65,8 @@ charges $200 a year for each extra. Fathom has no limit: its pricing page added
 unlimited team members on every plan, which we read on December 9, 2026.
 
 **Sites can cost extra.** Fathom includes 50 sites up to 500,000 pageviews and
-75 at a million, and sells more in packs of 50 for $100 a year, up to 15 packs.
-Past a million they only say bigger plans include more, so any packs you'd need
-there show as the top of a range.
+75 at a million, and sells more in packs of 50 for $100 a year. Past a million,
+the calculator shows any packs you'd need as the top of a range.
 
 **Funnels and revenue tracking can move you up a plan.** On Plausible both
 start on Business. Pirsch Standard has neither; their Plus plan has both.

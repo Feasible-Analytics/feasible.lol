@@ -69,9 +69,11 @@ Feasible doesn't read canvas, audio, fonts, GPU, battery, or installed plugins.
 
 ## Does the script write anything to the device?
 
-Yes. An **outbox** holds undelivered events in `localStorage` and clears them
-after delivery. An event that never gets delivered is dropped after seven days,
-so nothing sits there indefinitely. A **self-exclusion flag** lets you stop
+Yes. An **outbox** in `localStorage`, under `feasible_outbox`, holds each event
+while it's being sent. Once our server replies, the event comes out and the key
+stays behind holding an empty list. If a send fails, the event waits there and
+goes out with the next page view. One that never gets through is dropped after
+seven days. A **self-exclusion flag** lets you stop
 counting your own visits. Neither identifies a visitor.
 
 ## So do you need a consent banner?
