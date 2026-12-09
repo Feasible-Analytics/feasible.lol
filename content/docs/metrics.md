@@ -24,7 +24,8 @@ than let you find them in a meeting.
 - **Visit duration** - last activity minus first activity within a visit. A single-page visit has a
   duration only if the tab reported time on page.
 - **Time on page** - accumulated by the script only while the tab is both visible *and* focused, so a
-  page sitting behind another window doesn't bank hours.
+  page sitting behind another window doesn't bank hours. It's the same rule GA4 uses for
+  [average engagement time](/blog/what-is-average-engagement-time/).
 - **Scroll depth** - the furthest point reached, 1 to 100, as a percentage of the document height at
   the moment it was measured. Never below 1, so "never reported" and "didn't scroll" stay
   distinguishable.

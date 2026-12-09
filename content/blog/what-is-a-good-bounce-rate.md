@@ -59,7 +59,7 @@ Even under one rule, on one site, there isn't one good number. On the notes app 
 
 A good bounce rate is one you compare with itself. The same page, the same source, the same tool, this month against last month. If it climbs and nothing else changed, go and look at the page. If you're deciding whether to rewrite a landing page, split its bounce rate by source first, because visitors from some places leave fast whatever the page says.
 
-If you want to know whether people are reading, bounce rate isn't the number. Look at time on the page or [scroll depth](/help/what-is-scroll-depth/) next to it.
+If you want to know whether people are reading, bounce rate isn't the number. Look at time on the page or [scroll depth](/help/what-is-scroll-depth/) next to it. Time on the page is what GA4 reports as [average engagement time](/blog/what-is-average-engagement-time/), and it's a much smaller number than visit duration.
 
 ## If you're moving off GA4
 
