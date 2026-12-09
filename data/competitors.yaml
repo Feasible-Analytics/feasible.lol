@@ -240,14 +240,23 @@ extras:
     what: >-
       The cheapest premium plugin bundle. Up to 4 users, up to 5 million hits
       a month. $330 a month, or $275 a month billed annually. Matomo shows USD
-      or EUR by location; the EUR page's annual line (2,750) doesn't match its
-      own 275 a month, so the site quotes USD.
+      or EUR by location; the site quotes USD, from the page's own price feed
+      (matomo.org/pricing.php), re-read 2026-12-09.
     source: "https://matomo.org/pricing/"
 
   - vendor: "Matomo On-Premise"
     plan: "Business"
     price: "$17,400/yr"
     what: "Up to 20 users, up to 30 million hits a month. $1,450 a month billed annually."
+    source: "https://matomo.org/pricing/"
+
+  - vendor: "Matomo On-Premise"
+    plan: "Enterprise"
+    price: "$40,800/yr"
+    what: >-
+      Up to 50 users, up to 100 million hits a month. $3,400 a month billed
+      annually, $4,080 month to month. The first bundle with A/B testing, SSO
+      and crash analytics. Read 2026-12-09.
     source: "https://matomo.org/pricing/"
 
   - vendor: "Simple Analytics"

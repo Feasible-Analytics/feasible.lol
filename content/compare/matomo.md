@@ -174,5 +174,6 @@ the twenty-times difference is buying you reports you don't open.
 
 That's the whole pitch.
 
-More: [the whole price ladder](/compare/pricing/), or
+More: [the whole price ladder](/compare/pricing/),
+[eight Matomo alternatives and what each costs](/alternatives/matomo/), or
 [what's in Feasible](/features/).

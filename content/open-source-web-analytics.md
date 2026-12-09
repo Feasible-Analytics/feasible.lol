@@ -46,7 +46,7 @@ trusting a badge.
 |---|---|---|---|
 | **Feasible** | AGPL-3.0-or-later | Yes | Same build we host. No carve-out directory |
 | [Plausible](https://github.com/plausible/analytics/blob/master/LICENSE.md) | AGPL-3.0-or-later, except `extra/` | Yes, as Community Edition | `extra/` grants no rights and holds funnels, SSO, consolidated view and the Sites API. CE is a twice-yearly release. Sites and seats are unlimited in CE, and the Stats API **is** included |
-| [Matomo](https://github.com/matomo-org/matomo/blob/master/LICENSE) | GPL-3.0-or-later | Yes | GPL, not AGPL - no network-source clause. Premium plugins such as Funnels are proprietary under InnoCraft's EULA |
+| [Matomo](https://github.com/matomo-org/matomo/blob/master/LICENSE) | GPL-3.0-or-later | Yes | GPL, not AGPL - no network-source clause. Premium plugins such as Funnels are proprietary under InnoCraft's EULA, and [sold in yearly bundles](/alternatives/matomo/#how-much-matomo-costs) |
 | [Umami](https://github.com/umami-software/umami/blob/master/LICENSE) | MIT | Yes | **More permissive than ours**, and MIT since 2020. Their FAQ says Cloud has email reports and a streaming API the self-hosted build doesn't |
 | [PostHog](https://github.com/PostHog/posthog/blob/master/LICENSE) | MIT, except `ee/` | Yes | `ee/` needs an enterprise license to run in production |
 | [GoatCounter](https://github.com/arp242/goatcounter/blob/master/LICENSE) | EUPL-1.2 (modified) | Yes | Small, careful, philosophically close to us |
